@@ -304,7 +304,7 @@ evx("ドッグラン貸切体験",{t:["室内ドッグラン貸切体験","실�
 function evKey(e){if(!e._k)e._k=Array.isArray(e.t)?'s:'+e.t[0]:'u:'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);return e._k}
 function evGal(e){return e.gal&&e.gal.length?e.gal:(e.img?[e.img]:[])}
 function openEv(i){const e=EV[i],g=evGal(e);LB.list=g;EG.list=g;EG.m=0;const cl={exp:'eExp',sem:'eSem',hotel:'eHotel'},ap=applied[i];
- $('#dbody').innerHTML=`${g.length?`<div class="evg">${evgIn()}</div>${g.length>1?`<p class="sm galh">📷 ${t('galHint')}${g.some(x=>String(x).includes('images/ev/'))?`<br>※ ${t('galAIn')}`:''}</p>`:''}`:''}<div class="dl"><span class="tag">${t(cl[e.c])}</span>${e.u?`<span class="tag">${t('pend')}</span>`:(e.real?'':`<span class="tag">${t('smp')}</span>`)}<h2 style="margin-top:6px">${tx(e.t)}</h2><p class="evd">${e.d?tx(e.d):t('tbd')}</p>${e.host?`<p>${t('host')}: ${esc(e.host)}</p>`:''}<p>${tx(e.m)}</p>${e.x?`<p class="sm">${tx(e.x)}</p>`:''}
+ $('#dbody').innerHTML=`${g.length?`<div class="evg">${evgIn()}</div>${g.length>1?`<p class="sm galh">📷 ${t('galHint')}</p>`:''}`:''}<div class="dl"><span class="tag">${t(cl[e.c])}</span>${e.u?`<span class="tag">${t('pend')}</span>`:(e.real?'':`<span class="tag">${t('smp')}</span>`)}<h2 style="margin-top:6px">${tx(e.t)}</h2><p class="evd">${e.d?tx(e.d):t('tbd')}</p>${e.host?`<p>${t('host')}: ${esc(e.host)}</p>`:''}<p>${tx(e.m)}</p>${e.x?`<p class="sm">${tx(e.x)}</p>`:''}
  ${e.dt?`<h3 class="h3">${t('evInfo')}</h3><ul class="ul">${e.dt.map(d=>`<li>${tx(d)}</li>`).join('')}</ul><p class="sm">${t('evdN')}</p>`:''}
  <h3 class="h3">${t('apT')}</h3>`+(ap?`<div class="apok">${t('apOk')}</div><div class="act"><button class="btn o" data-mc="evun" data-n="${i}">${t('apCancel')}</button></div>`:
  `<form class="apf" data-n="${i}"><label>${t('apName')}<input name="n" required></label><label>${t('apCt')}<input name="c" required></label><label>${t('apN')}<select name="p"><option>1</option><option>2</option><option>3</option></select></label><label>${t('apMsg')}<textarea name="m" rows="2"></textarea></label><div class="act"><button class="btn">${t('apSend')}</button></div></form>`)+`</div>`;
@@ -338,42 +338,41 @@ const LB={list:[],i:0};
  document.body.appendChild(d);
  const tr=d.querySelector('.lbt'),v=d.querySelector('.lbv'),c=d.querySelector('.lbc');
  let pos=0,busy=0,tm=0;
- const n=()=>LB.list.length,off=()=>n()>1?1:0;
- // 前後に複製を置いて、最後→最初・最初→最後もなめらかにつなぐ
- const build=()=>{const L=LB.list,a=L.length>1?[L[L.length-1],...L,L[0]]:L;tr.innerHTML=a.map(s=>`<div class="lbs"><img src="${s}" alt="" draggable="false"></div>`).join('')};
- const place=(anim,dx)=>{tr.style.transition=anim?'transform .32s ease':'none';tr.style.transform=`translateX(calc(${-pos*100}% + ${dx||0}px))`};
- const label=()=>{const k=n();LB.i=((pos-off())%k+k)%k;if(d.open&&history.state&&history.state.m==='lb'&&history.state.p!==LB.i)history.replaceState({...history.state,p:LB.i},'');c.textContent=(LB.i+1)+' / '+k+(String(LB.list[LB.i]).includes('images/ev/')?'｜'+t('galAI'):'')};
- const settle=()=>{busy=0;if(pos<1)pos=n();else if(pos>n())pos=1;place(false)};
+ const n=()=>LB.list.length,off=()=>n()>1?2:0;
+ // 横長の画面では写真の幅を高さに合わせて、両隣の写真がいつも少し見えるようにする
+ let SW=84;const fit=()=>{SW=n()<2?100:Math.min(84,Math.max(40,(v.clientHeight*.92*4/3+10)/Math.max(1,v.clientWidth)*100));tr.style.setProperty('--sw',SW+'%');tr.classList.toggle('one',n()<2)};
+ // 前後に2枚ずつ複製を置いて、最後→最初・最初→最後もなめらかにつなぐ
+ const build=()=>{const L=LB.list,k=L.length,a=k>1?[L[k-2],L[k-1],...L,L[0],L[1]]:L;tr.innerHTML=a.map(s=>`<div class="lbs"><img src="${s}" alt="" draggable="false"></div>`).join('')};
+ const place=(anim,dx)=>{fit();tr.style.transition=anim?'transform .32s ease':'none';tr.style.transform=`translateX(calc(${(100-SW)/2-pos*SW}% + ${dx||0}px))`;[...tr.children].forEach((el,j)=>el.classList.toggle('on',j===pos))};
+ const label=()=>{const k=n();LB.i=((pos-off())%k+k)%k;if(d.open&&history.state&&history.state.m==='lb'&&history.state.p!==LB.i)history.replaceState({...history.state,p:LB.i},'');c.textContent=(LB.i+1)+' / '+k};
+ const settle=()=>{busy=0;if(pos<off())pos+=n();else if(pos>=n()+off())pos-=n();place(false)};
  const go=s=>{if(n()<2||busy)return;busy=1;pos+=s;place(true);label();clearTimeout(tm);tm=setTimeout(settle,340)};
- window.openLB=k=>{clearTimeout(tm);busy=0;x0=null;pid=null;build();pos=(k||0)+off();place(false);label();d.querySelector('.lbp').hidden=d.querySelector('.lbn').hidden=n()<2;if(!d.open)d.showModal()};
+ window.openLB=k=>{clearTimeout(tm);busy=0;x0=null;pid=null;build();pos=(k||0)+off();d.querySelector('.lbp').hidden=d.querySelector('.lbn').hidden=n()<2;if(!d.open)d.showModal();place(false);label()};
  d.querySelector('.lbx').onclick=()=>d.close();d.querySelector('.lbp').onclick=()=>go(-1);d.querySelector('.lbn').onclick=()=>go(1);
+ window.addEventListener('resize',()=>{if(d.open)place(false)});
  d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
  // 指・マウスで引っぱると一緒に動く
  let x0=null,y0=0,dx=0,mv=0,pid=null;
+ // 実際に写真が描かれている範囲（上下左右の余白を除く）
+ const pic=im=>{const b=im.getBoundingClientRect(),nw=im.naturalWidth,nh=im.naturalHeight;if(!nw||!nh)return b;const k=Math.min(b.width/nw,b.height/nh),w=nw*k,h=nh*k,l=b.left+(b.width-w)/2,t0=b.top+(b.height-h)/2;return{left:l,right:l+w,top:t0,bottom:t0+h}};
  v.addEventListener('pointerdown',e=>{if(e.button!==0||busy||x0!=null)return;x0=e.clientX;y0=e.clientY;dx=0;mv=0;pid=e.pointerId;v.setPointerCapture(pid)});
  v.addEventListener('pointermove',e=>{if(x0==null||e.pointerId!==pid)return;mv=Math.max(mv,Math.abs(e.clientX-x0),Math.abs(e.clientY-y0));if(n()<2)return;dx=e.clientX-x0;place(false,dx)});
  const end=e=>{if(x0==null||e.pointerId!==pid)return;const x0s=x0;x0=null;pid=null;if(Math.abs(dx)>50){go(dx<0?1:-1);return}
   // 写真の外（黒い余白）をタップしたら閉じる
-  mv=Math.max(mv,Math.abs(e.clientX-x0s),Math.abs(e.clientY-y0));if(mv<6){const im=tr.children[pos]&&tr.children[pos].querySelector('img'),r=im&&im.getBoundingClientRect();if(r&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)){place(false);d.close();return}}
+  mv=Math.max(mv,Math.abs(e.clientX-x0s),Math.abs(e.clientY-y0));if(mv<6){const im=tr.children[pos]&&tr.children[pos].querySelector('img'),r=im&&pic(im);if(r&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)){if(n()>1)for(const s of[-1,1]){const q=tr.children[pos+s],b=q&&pic(q.querySelector('img'));if(b&&e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom){place(true);go(s);return}}place(false);d.close();return}}
   place(true)};
  v.addEventListener('pointerup',end);v.addEventListener('pointercancel',e=>{if(x0==null||e.pointerId!==pid)return;x0=null;pid=null;place(true)});
  document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('.gal img');if(g)openLB(+g.dataset.gi||0)})})();
-Object.assign(T.ja,{"galAIn": "「AI」マークの写真はAIで作ったイメージ画像で、実際の様子とは異なります。"});
-Object.assign(T.ko,{"galAIn": "「AI」 표시가 있는 사진은 AI로 만든 이미지 예시이며, 실제 모습과 다를 수 있어요."});
-Object.assign(T.en,{"galAIn": "Photos marked AI are AI-generated illustrations, not the actual event."});
-Object.assign(T.ja,{"galAI": "イメージ画像（AI生成・実際の様子とは異なります）"});
-Object.assign(T.ko,{"galAI": "이미지 예시 (AI 생성·실제 모습과 다를 수 있어요)"});
-Object.assign(T.en,{"galAI": "Illustrative image (AI-generated, not the actual event)"});
 Object.assign(T.ja,{"galHint": "写真をタップすると大きく表示され、左右にスワイプして見られます"});
 Object.assign(T.ko,{"galHint": "사진을 누르면 크게 보이고, 좌우로 넘겨 볼 수 있어요"});
 Object.assign(T.en,{"galHint": "Tap a photo to view it full screen, then swipe left or right"});
 
 // ---- イベント写真：大1枚＋小3枚（タップで全画面ビューア） ----
 const EG={list:[],m:0};
-const evAria=(src,k,n)=>t('galOpen')+' '+(k+1)+' / '+n+(String(src).includes('images/ev/')?'（'+t('galAI')+'）':'');
+const evAria=(src,k,n)=>t('galOpen')+' '+(k+1)+' / '+n;
 Object.assign(T.ja,{"galOpen": "写真を大きく表示"});Object.assign(T.ko,{"galOpen": "사진 크게 보기"});Object.assign(T.en,{"galOpen": "Open photo"});
 function evgIn(){const g=EG.list,m=EG.m;
- return `<div class="evm"><img src="${g[m]}" alt="" aria-label="${evAria(g[m],m,g.length)}" data-ek="${m}" tabindex="0" role="button"><span class="evn">${m+1} / ${g.length}</span>${String(g[m]).includes('images/ev/')?`<span class="evai">${t('galAI')}</span>`:''}</div>`+(g.length>1?`<div class="evt">${g.map((x,k)=>k===m?'':`<span class="evtw"><img src="${x}" alt="" aria-label="${evAria(x,k,g.length)}" data-ek="${k}" tabindex="0" role="button">${String(x).includes('images/ev/')?'<i class="evtai">AI</i>':''}</span>`).join('')}</div>`:'')}
+ return `<div class="evm"><img src="${g[m]}" alt="" aria-label="${evAria(g[m],m,g.length)}" data-ek="${m}" tabindex="0" role="button"><span class="evn">${m+1} / ${g.length}</span></div>`+(g.length>1?`<div class="evt">${g.map((x,k)=>k===m?'':`<span class="evtw"><img src="${x}" alt="" aria-label="${evAria(x,k,g.length)}" data-ek="${k}" tabindex="0" role="button"></span>`).join('')}</div>`:'')}
 function evgGo(k){const n=EG.list.length;if(!n)return;EG.m=(k+n)%n;const b=document.querySelector('#dbody .evg');if(b)b.innerHTML=evgIn()}
 document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('.evg img');if(x){LB.list=EG.list;openLB(+x.dataset.ek)}});
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const x=e.target.closest&&e.target.closest('.evg img');if(x){e.preventDefault();LB.list=EG.list;openLB(+x.dataset.ek)}});
