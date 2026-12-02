@@ -6,7 +6,7 @@ Sources: Japanese pet media. Their own RSS is used when it exists; otherwise the
 site's articles are found through a Google News "site:" search RSS.
 Article text and photos are NOT copied: the site shows the title, the source name,
 the publisher's own thumbnail URL and a link to the original article."""
-import json, os, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
@@ -85,10 +85,25 @@ def fetch_source(src):
     """Publisher RSS first; Google News site: search as a fallback."""
     urls = ([src["own"]] if src.get("own") else []) + [gnews_url(src["site"])]
     for u in urls:
-        try:
-            got = parse(http_get(u, limit=3_000_000, timeout=30), src)
-        except Exception as e:
-            log("feed failed", src["name"], u[:60], repr(e)[:100])
+        got = None
+        waits = [3, 15, 40]               # Google News answers 429 if asked too fast: wait and retry
+        for k in range(len(waits)):
+            if "news.google.com" in u:
+                time.sleep(waits[k])      # always leave a gap between Google News requests
+            try:
+                got = parse(http_get(u, limit=3_000_000, timeout=30), src)
+                break
+            except urllib.error.HTTPError as e:
+                log("feed failed", src["name"], u[:60], repr(e)[:100])
+                if e.code != 429 or "news.google.com" not in u:
+                    break
+                ra = (e.headers.get("Retry-After") or "").strip() if e.headers else ""
+                if ra.isdigit() and k + 1 < len(waits):
+                    waits[k + 1] = min(max(int(ra), waits[k + 1]), 120)   # server's wait time, at most 2 minutes
+            except Exception as e:
+                log("feed failed", src["name"], u[:60], repr(e)[:100])
+                break
+        if got is None:
             continue
         fresh = [x for x in got if x["ts"] >= CUTOFF]
         log("feed", src["name"], "own" if u == src.get("own") else "google", "items", len(got), "fresh", len(fresh))
