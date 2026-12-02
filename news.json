@@ -1,267 +1,262 @@
 {
- "updated": 1796194252825,
+ "updated": 1796209562824,
  "items": [
   {
-   "title": "12薬局、東京調剤センターと動物調剤で業務提携",
-   "source": "Dellows News",
-   "url": "https://news.dellows.jp/1485665/",
-   "ts": 1796191274000,
-   "img": "https://news.dellows.jp/wp-content/uploads/2026/12/1485665_1.jpg"
+   "title": "ベッドに上がりたくて控えめに鳴いていた三毛猫…まさかの『可愛すぎる瞬間』が22万再生「赤ちゃんみたいｗ」「たまらないｗ」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat51195/",
+   "ts": 1796209555325,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/e6/nekochan_cat51195/nekochan_cat51195_1.jpg"
   },
   {
-   "title": "茂みで鳴いていた子猫を保護→1週間足らずで変化……澄んだ瞳に「なんてかわいい名前！」「素敵な瞳をしている」（LIMO）",
+   "title": "愛犬が異常にご飯を欲しがるけど大丈夫？犬が『過食症』になっているサイン5選 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64182/",
+   "ts": 1796209554859,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/11/wanchan_dog64182/wanchan_dog64182_1.jpg"
+  },
+  {
+   "title": "猫が『猫パンチ』を繰り出すときの理由3つ　実は上手に使い分けている？感情を見極めるポイントも - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat50740/",
+   "ts": 1796209554484,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/c2/nekochan_cat50740/nekochan_cat50740_1.jpg"
+  },
+  {
+   "title": "部屋の中を歩くと、後ろをついてくる『犬と猫』→なぜか一列に並んで…あまりにも『ドラクエすぎる光景』に3万いいね「勇者、遊び猫、遊び犬」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64507/",
+   "ts": 1796209554054,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/19/wanchan_dog64507/wanchan_dog64507_1.jpg"
+  },
+  {
+   "title": "男の子と大型犬が寝ていたので、様子を見に行った結果→お互いが『寝場所』を間違えていて…まさかの光景に2万いいね「あるあるｗ」「逆なんよ」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64520/",
+   "ts": 1796209553636,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/70/wanchan_dog64520/wanchan_dog64520_1.jpg"
+  },
+  {
+   "title": "仲良しな2匹の猫→1匹が『毛づくろい』をしてあげると…『まさかの展開』が可愛すぎると82万再生「無限ループで見てしまう」「声出たｗｗ」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat51187/",
+   "ts": 1796209553169,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/40/nekochan_cat51187/nekochan_cat51187_1.jpg"
+  },
+  {
+   "title": "猫に顔を近づける赤ちゃん→優しい『猫パンチ』を受けた結果…可愛すぎるリアクションに1.9万いいね「スローモーションみたいｗ」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat51154/",
+   "ts": 1796209552743,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/ff/nekochan_cat51154/nekochan_cat51154_1.jpg"
+  },
+  {
+   "title": "犬が異物を『喉に詰まらせた』ときの対処法3つ　絶対にやってはいけないタブー行為まで - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64077/",
+   "ts": 1796209552251,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/9a/wanchan_dog64077/wanchan_dog64077_1.jpg"
+  },
+  {
+   "title": "個性あふれる『別名』が付けられた猫種5選　思わずうなずく名前の由来や魅力をご紹介 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat50808/",
+   "ts": 1796209551513,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/08/nekochan_cat50808/nekochan_cat50808_1.jpg"
+  },
+  {
+   "title": "犬が『口の周り』を舐めているときの心理4つ　やめさせた方がいいの？知っておくべき行動の意味とは - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64171/",
+   "ts": 1796209551075,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/4c/wanchan_dog64171/wanchan_dog64171_1.jpg"
+  },
+  {
+   "title": "猫が『ご飯の時間前』に催促してくるときの対処法3選　要求に応えてもいいの？試したい改善策まで - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat50780/",
+   "ts": 1796209550726,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/c7/nekochan_cat50780/nekochan_cat50780_1.jpg"
+  },
+  {
+   "title": "犬にオヤツをあげようと『おすわり』させた結果→おしりの方を見ると『猫』がいて…まさかの光景に12万いいね「猫の表情ｗ」「巻き込み事故で草」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64537/",
+   "ts": 1796209550207,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/b1/wanchan_dog64537/wanchan_dog64537_1.jpg"
+  },
+  {
+   "title": "帰宅して猫の様子を確認したら、イスで…思わず笑う『ダンディーすぎる光景』に1万いいね「猫生1週目とは思えない貫禄」「惚れてまうやろｗ」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat51191/",
+   "ts": 1796209549831,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/03/nekochan_cat51191/nekochan_cat51191_1.jpg"
+  },
+  {
+   "title": "何気なく猫を見ていたら、犬が『猫を取られてしまう』と勘違いして…焦って見せた『まさかの光景』が174万再生「イチャイチャｗｗ」「悶絶した」 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/wanchan_dog64549/",
+   "ts": 1796209549494,
+   "img": "https://s.eximg.jp/exnews/feed/wanchan/c3/wanchan_dog64549/wanchan_dog64549_1.jpg"
+  },
+  {
+   "title": "保護当日、ハウスから顔を出した子猫…人間味あふれる『まさかの表情』に「フレディ・マーキュリーみたいｗ」「無加工なのマジかｗ」と爆笑の声 - エキサイトニュース",
+   "source": "エキサイトニュース",
+   "url": "https://www.excite.co.jp/news/article/nekochan_cat51196/",
+   "ts": 1796209547522,
+   "img": "https://s.eximg.jp/exnews/feed/nekochan/d5/nekochan_cat51196/nekochan_cat51196_1.jpg"
+  },
+  {
+   "title": "ペットを飼育する人が減少？愛犬や愛猫との暮らしにも物価高が直撃（CBCテレビ）",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/articles/2a459f4fad9bee96e4e16f0e4cf34b5e4dc48c0d?page=2",
-   "ts": 1796187480000,
-   "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015099-toushin-000-1-view.jpg?exp=10800"
+   "url": "https://news.yahoo.co.jp/articles/4a29e57d717f0fba73f711df2314a78732ad03a2",
+   "ts": 1796201400000,
+   "img": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-90000003-cbc-000-1-view.jpg?exp=10800"
+  },
+  {
+   "title": "ペットが突然規制対象に？獣医師が解説する外来生物法と飼い主の責任",
+   "source": "選挙ドットコム",
+   "url": "https://go2senkyo.com/seijika/200828/posts/1598295",
+   "ts": 1796199300000
+  },
+  {
+   "title": "寒くなると布団に入ってくる──犬・猫と一緒に寝る飼い主の約半数が冬は添い寝が増加！困りごと1位は「寝返りが打てない」",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfVmNPUGlVZEpoVjhpd2tDWHNDNzhJQVdmaTFpSm9KakVUOUF1cWRiZFRObmVqZmFoRW83VUxqdnM4a2pxZjctN1lReVR0ZXVWSjFXRDdFUDFwVkZXV2N4b0dCY3F1bGFLWkJoUGZIdGdqeXVMUUktTw?oc=5",
+   "ts": 1796193919000
+  },
+  {
+   "title": "動物病院専門の12薬局、東京調剤センターと動物調剤で業務提携 12月1日より首都圏の調剤・配送体制を強化",
+   "source": "PR TIMES",
+   "url": "https://prtimes.jp/main/html/rd/p/000000028.000133703.html",
+   "ts": 1796191274000,
+   "img": "https://prcdn.freetls.fastly.net/release_image/133703/28/133703-28-6f46d7562a1cbd8b2629df6faa2f2048-3900x1072.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
   },
   {
    "title": "【川崎市中原区】2月27日、ペット防災ワークショップに川崎市獣医師会の専務理事として登壇します",
    "source": "選挙ドットコム",
-   "url": "https://go2senkyo.com/seijika/200828/posts/1598120",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdWlrZDVNS3hldVRPYWxyd29RZ2k3a3BVLW5PSFRzYVVuLWROVDJpeWxHVi11SXI0T0pRYXhjbkRZNHgyX2pVbURCNm9FWU1pOUdpTkthRXBSY1B1TjRB?oc=5",
    "ts": 1796186598000
   },
   {
    "title": "獣医師が常駐し投薬・点眼にも対応！東京・南青山のペットホテル「dog fun」がシニア犬・持病犬の受け入れ開始",
    "source": "STRAIGHT PRESS",
-   "url": "https://straightpress.jp/20261202/1779658",
-   "ts": 1796182803000,
-   "img": "https://straightpress.jp/wp-content/uploads/2026/11/202611301800stpr_pethotel_eye.jpg"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QM0I5bUZ4R2xBQVZDbFdZRWdaM21vaHRrTnBucjl6cVdQU05aZ2txdXZLeGxZX1R2ZzZHN3RYbFNYS3VMemVjczBSMFRYTE9aT2NF?oc=5",
+   "ts": 1796182803000
   },
   {
-   "title": "立ち上がれずもがいていた子犬を緊急治療へ…脚の骨折と神経の損傷から回復に向かう姿に反響",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://limo.media/articles/-/149438",
-   "ts": 1796182080000,
-   "img": "https://img.limo.media/mw/96328f464dd26fe08650cdda25ea14ba344919.jpg?v=1&variant=ogp"
-  },
-  {
-   "title": "16坪の住宅に犬猫152匹、室内はカビ生え悪臭充満…多頭飼育崩壊の50代姉妹が支援要請、保護団体らが5時間かけて動物救出【韓国】",
-   "source": "ｄメニューニュース",
-   "url": "https://topics.smt.docomo.ne.jp/article/searchkoreanews/world/searchkoreanews-38548",
-   "ts": 1796179920000,
-   "img": "https://img.topics.smt.news.goo.ne.jp/picture/searchkoreanews/m_searchkoreanews-38548.jpg"
+   "title": "動物病院の診察待ち4時間超…！",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3TEI4YnpkSWp1Q19JZWczWEdyaGJpQlV5MXppaUQ0ZlpRNzZjZFFhVTZPUmhtcTU0XzRUR244YUYyOGhtYUE5RVRfWmFadVZMRThsbmVUbjhYbjVYbHk3cWtLOW1iUQ?oc=5",
+   "ts": 1796180420000
   },
   {
    "title": "「走る動物病院」小さな命に寄り添う 共和の中村院長、爬虫類や鳥類も診察",
    "source": "北海道新聞デジタル",
-   "url": "https://www.hokkaido-np.co.jp/article/1419112/",
-   "ts": 1796179473000,
-   "img": "https://static.hokkaido-np.co.jp/image/article/size1/d/e/2/9/de29c31b148fb6b7fea560cc8be40d65_1.webp?20261202154823"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ga1V4ajVXYXpPTWRVVnJsOXktX21tX2tIS240MDEtZ1FvWlE0MUpDcFBRVWswbWdOVjJBdTdzOUhNY2tWaTlvRDY5c0w1bU95enJhNFhsdWJBZw?oc=5",
+   "ts": 1796179473000
   },
   {
    "title": "飢えと虐待から回復した犬 新しい保護施設の草原を駆ける姿に反響",
    "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://limo.media/articles/-/149723",
-   "ts": 1796178660000,
-   "img": "https://img.limo.media/mw/54e6d9963bb11889aa040b5d830909aa140619.jpg?v=1&variant=ogp"
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sUnd2MkxSSjRDWWZ1SS1GaWtpanlZd2hDcTMtdWxqMk4wN0VoWHQ3VWRmaFRnWlpjMzBiemk4d2lnaGdlaTBPbEE0WHE?oc=5",
+   "ts": 1796178660000
   },
   {
    "title": "「国産原料が見つからなければ、商品は作らない」岐阜のペットフードメーカーBloomが全原材料の産地を公開",
    "source": "ニコニコニュース",
-   "url": "https://news.nicovideo.jp/watch/nw20066374?news_ref=20_20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TnRxd3ltaEVVbUJiMERPRW5oVzNESkdSMkZfeUZkTndlWmxGTXphWkc5Yk1kX3VsbW1wVlB1RFJhQUc0SXFqWHJSMzdEOWVtbTJNX1ZoODRTM3JtT01UdVBxRXRwSEU3?oc=5",
    "ts": 1796178448000
   },
   {
-   "title": "全国30名のパティシエが考案、犬猫用スイーツ全75品のブランド始動",
-   "source": "Dellows News",
-   "url": "https://news.dellows.jp/1473302/",
-   "ts": 1796173202000,
-   "img": "https://news.dellows.jp/wp-content/uploads/2026/12/1473302_1.jpg"
-  },
-  {
-   "title": "【東北初】もしもの時に、うちの子を落ち着かせてあげられる私へ。備える前に「その子を知る」を学べる獣医師の講演を、仙台・榴岡公園で 12月6日",
+   "title": "FluvJapan・Fluv Inc.・SAEが連携、日台のペットケア人材育成を推進",
    "source": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000019.000185321.html",
-   "ts": 1796173202000,
-   "img": "https://prcdn.freetls.fastly.net/release_image/185321/19/185321-19-8b238b836f84071634641c357f9ab18b-2160x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mNEZfVlhOYjlKRmhSdTFaUVVJTkdaTDc4SWd2eHEwelpwUXhHY25rOXZCemxtc251ZTFYYlEzQjZUX3EyVEVTNE5lZjNQSF9JOV9Cd1NFZHV5WlJZeTVqM0VNb2JKV2JnZFE?oc=5",
+   "ts": 1796176803000
   },
   {
-   "title": "仙台・榴岡公園でペット防災イベント、獣医師が講演",
+   "title": "FluvJapanとSAE、日台でペットケア人材育成へ",
    "source": "Dellows News",
-   "url": "https://news.dellows.jp/1472617/",
-   "ts": 1796173202000,
-   "img": "https://news.dellows.jp/wp-content/uploads/2026/12/1472617_1.jpg"
-  },
-  {
-   "title": "犬の健康な被毛と皮膚をサポートする「PE アロテクトX」12月7日新発売",
-   "source": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000016.000140252.html",
-   "ts": 1796173202000,
-   "img": "https://prcdn.freetls.fastly.net/release_image/140252/16/140252-16-70012780476d761360eb087172d03c6d-800x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-  },
-  {
-   "title": "洋菓子店の倒産が2年連続で過去最多。街のケーキ屋さんの新しいお客様は「犬と猫」。全国30名のパティシエが獣医師監修のペットスイーツを開発。“うちの子のおやつはケーキ屋さんで”を全国へ：紀伊民報AGARA｜和歌山県のニュースサイト",
-   "source": "AGARA 紀伊民報",
-   "url": "https://www.agara.co.jp/article/720574",
-   "ts": 1796173200000,
-   "img": "https://prtimes.jp/img/192920/1/resize/d192920-1-58e20bfd88f4bf0af35f-11.jpg"
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtUFJ1TjFUMGxxbEpOalJuWGY4elFzd2hjWTc2Y0ZObmdmSEtwOFl5d2EwclVNN0l5TUVtVmlkZmRuekhGV180?oc=5",
+   "ts": 1796176803000
   },
   {
    "title": "いぬねこ大譲渡会",
    "source": "ｄメニューニュース",
-   "url": "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10655617",
-   "ts": 1796173200000,
-   "img": "https://img.topics.smt.news.goo.ne.jp/picture/eventbank/m_eventbank-10655617.jpg"
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHlodWJkdEZNRS1FZkJFWS0xdzJvb1dsMGtUT3lOZ2FJNWVyZ1FZaTVvSnMyUUpqOURyTUJxV3cwMVFJcURZRE9hQzBKUE0zOXFJQ2ZJeUZlLW0zSnAxZElwb2l6VXVFUnZwQldsdEtSSkNDUDVOVVluM0VDWkl0aWN4TlFlYno2eFdYcFd1dWZxLVotUlFwS3RNcWg0UFkxNTBlVHAtRzFnNmNDVzg3NXFaVzNEWS1yV0tQZUVaRWpZUlVGdFM3a2xZT0lkZmtfR1lBaVJn0gGGAUFVX3lxTE40dUNxbXoweG03SFQ3RGNDVFZhNGR0bmU3a3l6Q2ozdE1TYm5USW5XbjVwUU9pQ2pzYW81ZmRMMDJseVl1WllEV09LVDZuMHVtV2RfTFpVcHVKa3ZodTZBY0tMSFROWXpsbFFJblFwaFNONFI5dl9kMFJIcUtveVF1QU04elNB?oc=5",
+   "ts": 1796173391000
   },
   {
-   "title": "洋菓子店の倒産が2年連続で過去最多。街のケーキ屋さんの新しいお客様は「犬と猫」。全国30名のパティシエが獣医師監修のペットスイーツを開発。“うちの子のおやつはケーキ屋さんで”を全国へ",
-   "source": "Infoseek",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000001_000192920/",
-   "ts": 1796173200000,
-   "img": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png"
+   "title": "全国30名のパティシエが考案、犬猫用スイーツ全75品のブランド始動",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xejBEX0hrb1I4b0Z1WFRkOExiM0ZvWlhTYVlTVzhaSVBwRkNsZW5pMnExQlFtdmNVOWNuMnVKekRTTEF3OEtr?oc=5",
+   "ts": 1796173202000
+  },
+  {
+   "title": "【東北初】もしもの時に、うちの子を落ち着かせてあげられる私へ。備える前に「その子を知る」を学べる獣医師の講演を、仙台・榴岡公園で 12月6日",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PLWl5S0hINk1TQjFYM1dic2E4S1FZanNzMkVYSlA1RmR0UC1Jc3hBX2VvUjR4MHhIMm5fS0l3d2cwTzNVVVFwWFhKN1VxbElucFMxMFBrZ3JRZ0w3NmZsSFFDNHZmeHNWSUE?oc=5",
+   "ts": 1796173202000
+  },
+  {
+   "title": "仙台・榴岡公園でペット防災イベント、獣医師が講演",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YSXdsc0s4bFRHUWxZcmlrSkRDVkoxeG9OS3dSSTctWll0Z0p0OFZHeEZXNjIwMVVINDV2UjJuRktwSHA1T1pn?oc=5",
+   "ts": 1796173202000
+  },
+  {
+   "title": "洋菓子店の倒産が2年連続で過去最多。街のケーキ屋さんの新しいお客様は「犬と猫」。全国30名のパティシエが獣医師監修のペットスイーツを開発。“うちの子のおやつはケーキ屋さんで”を全国へ：紀伊民報AGARA｜和歌山県のニュースサイト",
+   "source": "AGARA 紀伊民報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HUU5iMzg1RzcwYnVHX29vaWdfQ0dtV3NwRVBOR1c2T2RYQk4zVUlONmJ2NjFDY1paNTg1cGoyZFpaNlNWQVRtVDl2YzVDdDQ?oc=5",
+   "ts": 1796173200000
   },
   {
    "title": "「あとは元気になるだけ」路上で保護された子犬 血液寄生虫の治療に向き合う",
    "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://limo.media/articles/-/149452",
-   "ts": 1796167860000,
-   "img": "https://img.limo.media/mw/ff33c4221b59a50c50dd5ec75895befb93355.jpg?v=1&variant=ogp"
-  },
-  {
-   "title": "寒くなると布団に入ってくる──犬・猫と一緒に寝る飼い主の約半数が冬は添い寝が増加！困りごと1位は「寝返りが打てない」",
-   "source": "PR TIMES",
-   "url": "https://prtimes.jp/main/html/rd/p/000000157.000023848.html",
-   "ts": 1796167201000,
-   "img": "https://prcdn.freetls.fastly.net/release_image/23848/157/23848-157-fceabcc03da602138c8766079e636907-2148x1534.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12eV9Bc0JoMS1DOUtKdGxETWFXOGw4VUxYU0k0bWFveG1uUnFxTHQ3Y0VaVTFna0cyeEhXYnJZZW9IeEhFTUtSZU9ZajY?oc=5",
+   "ts": 1796167860000
   },
   {
    "title": "愛子さま25歳、新たな保護犬との暮らしが伝える命の尊さ 天皇ご一家が示すペットショップ以外の選択肢 #エキスパートトピ",
    "source": "Yahoo!ニュース",
-   "url": "https://news.yahoo.co.jp/expert/articles/64eda78cd8f5947ac7a8f42632b71807d7dab630",
-   "ts": 1796166078000,
-   "img": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02778401/title-1796089988467.jpeg?exp=10800"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjgyVnFwNDZ6RktCZTZocmdiTW13aGFKYWVrTWJKNm9iVXdJYkNxbVFvcklJVFJKd1BibV9mODR6R3JmMVR1SkZnTXlyeFU4TjRpVkgtazFPT3F4R2EyLVhPVVlBdFdrMGc2MVl2NVh3LTZaZUR1QzFnM2pCSzZYV0xyNVpnNXNN?oc=5",
+   "ts": 1796166078000
   },
   {
    "title": "「過去は過酷でも、未来は希望に満ちている」墓地の箱に捨てられていた子犬3匹の現在に反響",
    "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://limo.media/articles/-/149720",
-   "ts": 1796159040000,
-   "img": "https://img.limo.media/mw/c6faa00dc910490a3a26d696f80f206b91171.jpg?v=1&variant=ogp"
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtczkwczFDcGhXeGNTd21DSi1rM3pWeWhoY1plQUVLLXo1RUFXRzBxdmFRSURSUV9TSHhCNnozVm1HU0pQM3hzZUFjaUQ?oc=5",
+   "ts": 1796159040000
   },
   {
    "title": "不幸の連鎖を断つ予防、保護猫の不妊去勢手術 断らない動物病院の院長の思い",
    "source": "中日新聞Web",
-   "url": "https://www.chunichi.co.jp/article/1347564?rct=aichi",
-   "ts": 1796155800000,
-   "img": "https://static.chunichi.co.jp/image/article/size1/6/b/a/6/6ba67ec5993a795c8365d19f108f880c_1.jpg"
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Id1NOWDkyN3JTWGJ6eTY2T3dpT1VZekdNUG00RmlFYjN6VkU2ZDFDT0xMVkJhVUFkTF9iekhacWFkcDUxMXdnNlJhcnlDT1dFT1B5S1BRNHJyWUFGRldaSTVB?oc=5",
+   "ts": 1796155800000
   },
   {
    "title": "画像12 / 18＞【1682人に大調査】好きなペットランキング1位に輝くのはどっち？ペット人気増で意外な結果に!?苦手なペットや理由も調査",
    "source": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/article/1077021/image10748272.html",
-   "ts": 1796155669000,
-   "img": "https://news.walkerplus.com/article/1077021/10755187_615.jpg"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oOHp4OEkwbmpUemdudkV6NVZ6cGJMbWZkcEc1SGJBQmhTVHhEV3VwWUItV0F6XzJJOVVGdkd4YXdvZVZQWlY0ZDFnd2RfbHRzUkduRTZ3amJ2Rk1oM3Z1MkNWMDVTS19GWHNLRkZn?oc=5",
+   "ts": 1796155669000
+  },
+  {
+   "title": "冬の思い出、第一アイペッ撮（ト）！3大プレゼントキャンペーン",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TdlgtaGQzLWxVSEQ2Q3dtQlpXYjJFRlJGZmtlNFJ6NlBRTC1obzgyc182NG51NnNFSmJIMzFjQzRYUWtBZmx3a3VqdTNsaVlUZC10b1dYcU9iUDYzblJETlEyQVdNUHhoOGVUVWxya3hHVTl2YlR6Sg?oc=5",
+   "ts": 1796140829000
   },
   {
    "title": "ペット防災手帳を作成 持ち出し品や心構え解説 高知・四万十市 2026.12.1付",
    "source": "公明新聞電子版プラス",
-   "url": "https://digital.komei-shimbun.jp/kmd/article/0465202612010701",
-   "ts": 1796140498000,
-   "img": "https://v2-meta.komei-shimbun.jp/TCDBWS/DownloadS3?s3FileKey=/KM/photo/image/2026/11/30/AKM2026120120261126-001014/858ccbd381905fcdd5fdb0c370d50d9bc4c57e2cc424df0d1ad3c1903c922491/CAKM2026120120261126-001014.jpg"
-  },
-  {
-   "title": "【2026年12月最新版】ペット保険ランキングを更新！｜ｉ保険（あいほけん）",
-   "source": "Infoseek",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000000049_000153760/",
-   "ts": 1796134202000,
-   "img": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mZS1STXhUZlpSQ1VBSkhqTFBFVlpQYVM5OXQ4dFUxMS1seWhrSHM4a25XamZETXQyeENXNW5IYlpxOUdPQWJoR3ZBZDNWWEJNWWdHZGRRZUlIcjBpWmJVNFJJdG9LSHFKdDlLX053?oc=5",
+   "ts": 1796140498000
   },
   {
    "title": "この夏、守りたい命があります。 保護犬猫シェルターからのSOS",
    "source": "クラウドファンディング - READYFOR",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4Q01rRVFPdTNKNTlObGxqZm9jcmIyXzRjYmZwUlhvVFpSTXpkLW5HTFRoSlU2SzhTUmhsQ3J2S243NzZnb0Q0Rk5fTQ?oc=5",
    "ts": 1796124477000
-  },
-  {
-   "title": "なんかやったな？ バレバレの愛犬がニコニコでリビングへの道をふさぐが？／まめきちまめこニートの日常1（毎日が発見ネット）",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2dpMkxScGZ5Y0V5SEZEVTJJRGpzNko5ZDZzT21Qck1tUjdHVmpMdmx5TkpnYkROckR4RnJRdlhZNThQdWo3OW10OHV1aW9xczhQNmNfZ2RiYnhyLTg2VnVKRGpnODRPM0ExaDh0SkpDTkw0ZTJ2YmNlNEpYNGlaaVdLd25aaXhGSjdOU1NsbFY?oc=5",
-   "ts": 1796122800000
-  },
-  {
-   "title": "事故に遭い路地で倒れていた犬を保護 一生麻痺が残るかもと診断されるも、リハビリで再び立ち上がり穏やかに暮らす姿に反響",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pdjlnNktMMHJlMUhmRHV5bTNJeVVpT09UaGw5Yk4yRDM2cE8xY1k5bDBvNkJhVWN5aExIa1F2TWtHS3hqTy04bW01OXhmUDdlR00tRnlkNVY3STlvU0FNN1JhYzVEVmpVMUJ3Y0hQSFFfZHhnUEZZVjJLZUVnZjA?oc=5",
-   "ts": 1796120880000
-  },
-  {
-   "title": "いざというときに焦らないために！ 今から準備しておきたいペットのための防災 (クロワッサンオンライン)",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGpvSnlhMUFfRUN5UzNNX1dFUjlEaC1heTFaSG00N1J6cVhqRzJVLVdzbzNBRXhHRmRlN0s2SllNOGtNUlBjdkFCU1ZFb3dfb1pKNk1IZ29uQU1hVEU3WnVpd3I5TGQzTkNHU25rYk05LTc5U29YeEdqdTJuLTdhR2FTS0dEdXdVc2JjVHFn?oc=5",
-   "ts": 1796119250000
-  },
-  {
-   "title": "犬猫生活、岐阜県高山市の「山王動物病院」を事業承継、グループ3拠点目・中部初進出",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UVFY5RTRtdkhlbWJiSnNNRFFrblJwLVhvZVdfNUVoQ3FIazRXRWlBZFlNYzhCN1ktcDE3b1IwV3Y1X2hqcDVHSVZfNzFXQ1NfUEZNTmd1eTE2OU5LYXRzU2ZfODd2VE9UT0hNU2IwNEc0VHFGT0E?oc=5",
-   "ts": 1796117437000
-  },
-  {
-   "title": "大分市大手町に保護犬猫ふれあいカフェ『ANELLA CAFE』がオープンするようです",
-   "source": "LOG OITA",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VV3lNOUxEQU81MVpDNHgwZXc1Z09EbUlNSzY3SVExUzJNOFhHWmhTRFMtbldHUWlYRmRLSmZaZHZCdy0yS2ZNT0poNnhoV1lFbXZ3TA?oc=5",
-   "ts": 1796116770000
-  },
-  {
-   "title": "愛子さま25歳のお誕生日に寄せて。港区の保護犬活動とペット防災、20年以上の愛犬との歩み",
-   "source": "選挙ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaazRubVZqcEpELTVOUkM5dDFGdkMyeW1QSVUyN01aZHVaYU5FY3ZDeEZsanhLM0NQUkJkM1B4TzVfNVFMN2N5MTNYaTZpTl9XWlNjWF8tVGVOTUhKcVNJ?oc=5",
-   "ts": 1796113398000
-  },
-  {
-   "title": "クマから愛犬を守るには？獣医師が解説する野生動物とペットの接触事故",
-   "source": "選挙ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5STnNOcmdTX0NOTzE3V3A3V05WSmFwRnR2cFZJbDQ3S2UzQ1NPUjc1b2FDMGgybmEzTGlZQ3JIb3FJVENncE96MG5WWHFkSkk5TVVEQlhPZUZVRmQ2TGVB?oc=5",
-   "ts": 1796113398000
-  },
-  {
-   "title": "「獣医師に学ぶ犬猫の健康管理セミナー」について",
-   "source": "福島県ホームページ",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rYzVZQVI2SjhfQUU0Vzk0ZHRQUkxvbmE3OFdmMHpXOTJDS21VNmRGbXQyS3UwbXI4VHZ2Rk95NVRCRnN0V1huc00tZnpTb2NRUy1SRUc1bDItYU5XaU1DWkljQWRrZmliSUVmYjFHVWg?oc=5",
-   "ts": 1796113030000
-  },
-  {
-   "title": "犬の歯みがきを通じて健康づくりを行うペットサロン＆ホテル「PET CARE＆HOTEL yippee 京都北山店」誕生",
-   "source": "STRAIGHT PRESS",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWbFhzZk95aTlYd1NSOGxudXptd0lHdVp0enljdXFIbm5tOUpuYjNSX1VSc2JqeDluUi0wU2VDcVBwMjdvRXNlOE1XRU1xMndSUWNJ?oc=5",
-   "ts": 1796111922000
-  },
-  {
-   "title": "「完璧でなくていい」腫瘍の手術を乗り越えた高齢の保護犬、家族探しの投稿に反響",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qQlhIMS1Gd2h6OENJaEQxV3d0T3ZCaEg0bURrUXVfRU1vd3pPdHUtYU1YWFI2Y3lmQXBqcDNQWmF1ZnkycTFnMU5OM1o?oc=5",
-   "ts": 1796108640000
-  },
-  {
-   "title": "保護猫達の命を繋ぎ不幸な命をなくす為の活動にご支援お願いいたします",
-   "source": "クラウドファンディング - READYFOR",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zTURGbmJjd3MwWDNPeXVlMzhrMmtrSlVXM1JaTzlxellwTkozaWxjWHJfMTd4RHppblFlbndRMWJVWC1lcXE0cWFOZw?oc=5",
-   "ts": 1796106069000
-  },
-  {
-   "title": "2年前に『道端で倒れていた大型犬』を保護→家族としてお迎えした結果…感動的な『現在』に3万いいね「幸せになれてよかった」「ただただ泣いた」",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44LW8yYTFDQUlUQ0hWOHNRRGxnMWJsVUhmcXVEYXY4RXhfRW5TR1E3c2NpS0x2enBUVGVydG9pOS1WcWRlZHl4UGV6OUJRZ21RdnNqNEZYVU5NdmlqeURnWVBkRVE?oc=5",
-   "ts": 1796104200000
-  },
-  {
-   "title": "路上で一家から暴力を受け「命の危険もあった犬」を救助 新たな環境で新しい家族を探す姿に「愛してくれる家族と出会って」",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrZzgyanFJbFdpVWxjaExPdEpGVExmYi1Oc1RUNVdPNEdieEU5d3JQNUoxVHpTUG9hRzBzSWpXU2VLTlVTY2NfakQyelQ?oc=5",
-   "ts": 1796101860000
-  },
-  {
-   "title": "1年以上家族が決まらない保護犬・保護猫は43.6％、保護犬・保護猫へクリスマスプレゼント企画 12/1開始",
-   "source": "PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kM1lvVko1b09fVjl3cC1fRGFNZkthTmhtNDc4TEdaOENic01SSFFUei1XTk1YeVNZWVpRNXZvcWdZUUJvV0JiOTNJSmpxRzhwY3dGbDVOQVNRQ3VXTlRLejIwSy15QUVqMkE?oc=5",
-   "ts": 1796099577000
-  },
-  {
-   "title": "ペットフード販売やペットケア事業を展開する犬猫生活株式会社が有限会社山王動物病院の動物病院事業を承継",
-   "source": "STARTUP LOG",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYbG1sUHlqTWVHTDdaSFJwRExsU0luSGhETGFrTGRGZ195eDVwNVRqN1FVT3hDMDdjRHNXb3FFQTh5bnJCTUxudVZmd0JWSHc?oc=5",
-   "ts": 1796098815000
   }
  ]
 }
