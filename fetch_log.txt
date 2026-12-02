@@ -1,28 +1,6 @@
-2026-12-02T06:47:44.888001+00:00
-excite list failed <HTTPError 403: 'Forbidden'>
-gn no sg/ts CBMiakFVX3lx
-gn no sg/ts CBMiR0FVX3lx
-gn no sg/ts CBMiX0FVX3lx
-gn no sg/ts CBMiU0FVX3lx
-gn no sg/ts CBMiTEFVX3lx
-gn no sg/ts CBMiiwFBVV95
-gn no sg/ts CBMiWkFVX3lx
-gn no sg/ts CBMiTEFVX3lx
-gn no sg/ts CBMiaEFVX3lx
-gn no sg/ts CBMi1gFBVV95
-gn no sg/ts CBMiR0FVX3lx
-gn no sg/ts CBMiakFVX3lx
-gn no sg/ts CBMiR0FVX3lx
-gn no sg/ts CBMiakFVX3lx
-gn no sg/ts CBMiT0FVX3lx
-gn no sg/ts CBMickFVX3lx
-gn no sg/ts CBMiTEFVX3lx
-gn no sg/ts CBMiakFVX3lx
-gn no sg/ts CBMiiAFBVV95
-gn no sg/ts CBMiTEFVX3lx
-gn no sg/ts CBMiYkFVX3lx
-gn no sg/ts CBMibkFVX3lx
-gn no sg/ts CBMibkFVX3lx
-gn no sg/ts CBMickFVX3lx
+2026-12-02T06:48:34.371889+00:00
+excite list bytes 100433 article links 15
+gn debug https://news.google.com/articles/CBMiakFVX3lx len 399968 final https://news.google.com/articles/CBMiakFVX3lxTE1XUTltUzdQb2t6Vk93QWdEU has_attr False consent False head <!doctype html><html lang="ja" dir="ltr"><head><base href="https://news.google.com/"><link rel="preconnect" href="//www.gstatic.com"><meta name="referrer" conte
+gn debug https://news.google.com/rss/articles/CBMiakFV len 399968 final https://news.google.com/rss/articles/CBMiakFVX3lxTE1XUTltUzdQb2t6Vk93Q has_attr False consent False head <!doctype html><html lang="ja" dir="ltr"><head><base href="https://news.google.com/"><link rel="preconnect" href="//www.gstatic.com"><meta name="referrer" conte
 images found 0 of 24
-wrote 40 items; 0 with image
+wrote 40 items; 15 with image
