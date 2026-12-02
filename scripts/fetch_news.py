@@ -92,6 +92,80 @@ def parse_article(url, html):
         return None
     return {"title": title, "source": source, "url": url, "ts": ts, "img": img}
 
+
+import base64, time
+
+def gn_id(url):
+    m = re.search(r"/articles/([^/?]+)", url)
+    return m.group(1) if m else ""
+
+def resolve_google(url):
+    """Resolve a news.google.com/rss/articles/... link to the publisher URL (best effort)."""
+    if "news.google.com" not in url:
+        return url
+    gid = gn_id(url)
+    if not gid:
+        return ""
+    try:
+        raw = base64.urlsafe_b64decode(gid + "=" * (-len(gid) % 4))
+        m = re.search(rb"https?://[^\x00-\x20\"<>]+", raw)
+        if m:
+            return m.group(0).decode("utf-8", "ignore")
+    except Exception:
+        pass
+    try:
+        html = http_get("https://news.google.com/rss/articles/" + gid + "?hl=ja&gl=JP&ceid=JP:ja", limit=300_000, timeout=10).decode("utf-8", "replace")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', html)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', html)
+        if not (sg and ts):
+            log("gn no sg/ts", gid[:12])
+            return ""
+        inner = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], gid, int(ts.group(1)), sg.group(1)], separators=(",", ":"))
+        body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]], separators=(",", ":"))}).encode()
+        req = urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body,
+                                     headers={**UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            txt = r.read().decode("utf-8", "replace")
+        part = txt.split("\n\n", 1)[1]
+        arr = json.loads(part)
+        out = json.loads(arr[0][2])
+        u = out[1]
+        return u if isinstance(u, str) and u.startswith("http") else ""
+    except Exception as e:
+        log("gn resolve failed", gid[:12], repr(e)[:120])
+        return ""
+
+def og_image(url):
+    try:
+        html = http_get(url, limit=250_000, timeout=10).decode("utf-8", "replace")
+    except Exception as e:
+        log("og fetch failed", url[:60], repr(e)[:80])
+        return ""
+    img = unescape(meta(html, "og:image", "twitter:image", "twitter:image:src"))
+    if img.startswith("//"):
+        img = "https:" + img
+    elif img.startswith("/"):
+        pu = urllib.parse.urlparse(url)
+        img = "%s://%s%s" % (pu.scheme, pu.netloc, img)
+    return img if img.startswith("https://") else ""
+
+def add_images(items, limit=24, budget=240):
+    t0 = time.time()
+    ok = 0
+    for it in items[:limit]:
+        if it.get("img") or time.time() - t0 > budget:
+            continue
+        real = resolve_google(it["url"])
+        if not real:
+            continue
+        if "news.google.com" not in real:
+            it["url"] = real
+        img = og_image(real)
+        if img:
+            it["img"] = img
+            ok += 1
+    log("images found", ok, "of", min(limit, len(items)))
+
 def excite_items():
     out = []
     try:
@@ -131,6 +205,7 @@ def main():
             items.append(x)
     items.sort(key=lambda x: -x["ts"])
     items = items[:MAX_ITEMS]
+    add_images(items)
     if not items:
         print("no items fetched; keeping previous news.json", file=sys.stderr)
         return
