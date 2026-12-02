@@ -41,11 +41,12 @@ def log(*a):
 UA = {"User-Agent": "Mozilla/5.0 (MungCat news bot)"}
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 GN_DEBUG = [0]
+GN_FAIL = [0]
 EXCITE_LIST = "https://www.excite.co.jp/news/pet/"
 MAX_PAGES = 15
 
 def http_get(url, limit=500_000, timeout=20):
-    req = urllib.request.Request(url, headers=UA)
+    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "ja,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(limit)
 
@@ -123,7 +124,7 @@ def resolve_google(url):
                                                       "Cookie": "CONSENT=YES+cb; SOCS=CAI"})
             try:
                 with urllib.request.urlopen(req, timeout=10) as r:
-                    html = r.read(400_000).decode("utf-8", "replace")
+                    html = r.read(1_500_000).decode("utf-8", "replace")
                     final = r.geturl()
             except Exception as e:
                 log("gn page failed", pu[:50], repr(e)[:80])
@@ -172,8 +173,12 @@ def add_images(items, limit=24, budget=240):
     for it in items[:limit]:
         if it.get("img") or time.time() - t0 > budget:
             continue
+        if GN_FAIL[0] >= 3 and "news.google.com" in it["url"]:
+            continue
         real = resolve_google(it["url"])
         if not real:
+            if "news.google.com" in it["url"]:
+                GN_FAIL[0] += 1
             continue
         if "news.google.com" not in real:
             it["url"] = real
