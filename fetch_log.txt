@@ -1,12 +1,12 @@
-2026-12-02T13:46:47.623485+00:00
-excite list failed <HTTPError 403: 'Forbidden'>
-og fetch failed https://go2senkyo.com/seijika/200828/posts/1598544 <HTTPError 403: 'Forbidden'>
-og fetch failed http://www.excite.co.jp/news/article/wanchan_dog64549/ <HTTPError 403: 'Forbidden'>
-og fetch failed https://go2senkyo.com/seijika/200828/posts/1598295 <HTTPError 403: 'Forbidden'>
-og fetch failed https://news.nicovideo.jp/watch/nw20068444?news_ref=media274 <HTTPError 403: 'Forbidden'>
-og fetch failed https://go2senkyo.com/seijika/200828/posts/1598120 <HTTPError 403: 'Forbidden'>
-og fetch failed https://readyfor.jp/projects/177523 <HTTPError 403: 'Forbidden'>
-og fetch failed https://news.nicovideo.jp/watch/nw20066663?news_ref=tag <HTTPError 403: 'Forbidden'>
-og fetch failed https://news.nicovideo.jp/watch/nw20066374?news_ref=20_20 <HTTPError 403: 'Forbidden'>
-images found 16 of 24
-wrote 40 items; 16 with image
+2026-12-02T16:17:33.659438+00:00
+feed わんちゃんホンポ google items 100 fresh 100
+feed failed ねこちゃんホンポ https://news.google.com/rss/search?q=site%3Anekochan.jp+when <HTTPError 429: 'Too Many Requests'>
+feed failed sippo https://news.google.com/rss/search?q=site%3Asippo.asahi.com+ <HTTPError 429: 'Too Many Requests'>
+feed いぬのきもち・ねこのきもち google items 0 fresh 0
+feed ねこうぇぶ own items 20 fresh 2
+feed Cat Press own items 10 fresh 0
+feed Cat Press google items 0 fresh 0
+feed もふたん own items 0 fresh 0
+feed もふたん google items 0 fresh 0
+images found 14 of 14
+wrote 14 items; 14 with image
