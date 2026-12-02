@@ -492,7 +492,11 @@ BZ.live=[];BZ.snsSt='load';BZ.nwSt='seed';BZ.nwUp=0;
 const bzSafe=u=>/^https?:\/\//.test(u||'')?u:'#';
 const bzAgoTs=ts=>ago(Math.max(1,Math.floor((Date.now()-ts)/36e5)));
 const bzStat=()=>'';const bzStat0=()=>BZ.tab==='sns'?(BZ.snsSt==='live'?t('bzLive').replace('{n}',BZ.live.length):BZ.snsSt==='load'?t('bzLoad'):t('bzFail')):(BZ.nwSt==='live'?t('bzNwLive'):t('bzNwSeed'));
-async function bzNews(){try{const r=await fetch('news.json?'+bzWin(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();const it=(d.items||[]).filter(x=>x&&x.title&&/^https?:/.test(x.url||'')&&x.ts).map(x=>({...x,img:/^https:\/\//.test(x.img||'')?x.img:''}));if(it.length){BZ.nw=it.sort((a,b)=>b.ts-a.ts);BZ.nwSt='live';rBuzz()}}catch(_){}}
+// news.jsonはGitHubで3時間ごとに自動更新される。raw（リポジトリの最新ファイル）→ Pages → 同梱の順に読み、いちばん新しいものを使う
+const NEWS_URLS=['https://raw.githubusercontent.com/choiwonseok1120-maker/linowon/main/news.json','https://choiwonseok1120-maker.github.io/linowon/news.json','news.json'];
+async function bzNews(){await Promise.all(NEWS_URLS.map(async u=>{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);try{const r=await fetch(u+'?'+bzWin(),{cache:'no-store',signal:ac.signal});if(!r.ok)return;const d=await r.json();const it=(d&&Array.isArray(d.items)?d.items:[]).filter(x=>x&&x.title&&/^https?:/.test(x.url||'')&&x.ts&&Date.now()-x.ts<30*864e5).map(x=>({...x,img:/^https:\/\//.test(x.img||'')?x.img:''}));const up=+d.updated||0;
+  // 先に届いた方をすぐ表示し、あとから届いた方が新しければ入れ替える
+  if(it.length&&up>(BZ.nwUp||0)){BZ.nwUp=up;BZ.nw=it.sort((a,b)=>b.ts-a.ts);BZ.nwSt='live';rBuzz()}}catch(_){}finally{clearTimeout(to)}}))}
 async function bzSocial(){const hosts=['https://mastodon.social','https://mstdn.jp'],tags=['犬','猫','ペット','愛犬','愛猫'];const seen=new Set(),out=[];
  const jobs=[];hosts.forEach(h=>tags.forEach(g=>jobs.push((async()=>{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),9000);try{const r=await fetch(h+'/api/v1/timelines/tag/'+encodeURIComponent(g)+'?limit=40&only_media=true',{signal:ac.signal});if(!r.ok)return[];return await r.json()}catch(_){return[]}finally{clearTimeout(to)}})())));
  const res=await Promise.all(jobs);const bad=/nsfw|r-?18|18禁|エロ|えろ|殺|グロ/i;

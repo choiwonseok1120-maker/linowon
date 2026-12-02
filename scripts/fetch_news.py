@@ -1,36 +1,100 @@
 #!/usr/bin/env python3
-"""Fetch pet-related news headlines (title + link only) and write news.json.
-Run by GitHub Actions every 3 hours. Uses only the Python standard library."""
+"""Fetch pet news headlines (title + link + thumbnail URL only) and write news.json.
+Run by GitHub Actions every 3 hours. Uses only the Python standard library.
+
+Sources: Japanese pet media. Their own RSS is used when it exists; otherwise the
+site's articles are found through a Google News "site:" search RSS.
+Article text and photos are NOT copied: the site shows the title, the source name,
+the publisher's own thumbnail URL and a link to the original article."""
 import json, os, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
-QUERIES = ["ペット 犬 猫", "保護犬 保護猫", "ペット 防災", "動物病院 ペット", "フェレット うさぎ 爬虫類 ペット"]
 MAX_ITEMS = 40
+MAX_AGE_DAYS = 14          # older articles are dropped (some sources mix in years-old pages)
+PER_SOURCE = 12            # so one busy source does not push out all the others
+PET_WORDS = re.compile(r"犬|猫|ねこ|ネコ|いぬ|イヌ|ペット|動物|わんこ|にゃん|うさぎ|ウサギ|フェレット|ハムスター|インコ|鳥|爬虫類|保護|獣医")
 
-def feed_url(q):
+# name: shown on the site / site: Google News "site:" query / own: publisher RSS (preferred)
+# pet_only: keep only titles with pet words (for general-interest sites)
+SOURCES = [
+    {"name": "わんちゃんホンポ", "site": "wanchan.jp"},
+    {"name": "ねこちゃんホンポ", "site": "nekochan.jp"},
+    {"name": "sippo", "site": "sippo.asahi.com"},
+    {"name": "いぬのきもち・ねこのきもち", "site": "pet.benesse.ne.jp"},
+    {"name": "ねこうぇぶ", "site": "nekoweb.jp", "own": "https://nekoweb.jp/feed"},
+    {"name": "Cat Press", "site": "cat-press.com", "own": "https://cat-press.com/feed"},
+    {"name": "もふたん", "site": "mofutan.net", "own": "https://mofutan.net/feed", "pet_only": True},
+]
+
+def gnews_url(site):
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q + " when:7d", "hl": "ja", "gl": "JP", "ceid": "JP:ja"})
+        {"q": "site:%s when:%dd" % (site, MAX_AGE_DAYS), "hl": "ja", "gl": "JP", "ceid": "JP:ja"})
 
-def parse(xml_bytes):
+CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}encoded"
+MEDIA_NS = "{http://search.yahoo.com/mrss/}"
+
+def item_image(it):
+    """Thumbnail URL from a publisher RSS item (media:content, enclosure, or first <img>)."""
+    for tag in (MEDIA_NS + "content", MEDIA_NS + "thumbnail", "enclosure"):
+        for el in it.iter(tag):
+            u = el.get("url") or ""
+            typ = el.get("type") or ""
+            medium = el.get("medium") or ""
+            # media:thumbnail is always an image; others must say image in type or medium
+            is_img = tag.endswith("thumbnail") or typ.startswith("image/") or medium == "image" \
+                or (not typ and not medium and re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", u, re.I))
+            if u.startswith("https://") and is_img:
+                return u
+    for tag in (CONTENT_NS, "description"):
+        # exact "src" attribute only (not data-src / data-lazy-src)
+        m = re.search(r'<img\b[^>]*?\ssrc=["\'](https://[^"\']+)["\']', it.findtext(tag) or "", re.I)
+        if m:
+            return unescape(m.group(1))
+    return ""
+
+def parse(xml_bytes, src):
     out = []
     root = ET.fromstring(xml_bytes)
     for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
+        title = unescape((it.findtext("title") or "").strip())
         link = (it.findtext("link") or "").strip()
         pub = it.findtext("pubDate")
         src_el = it.find("source")
-        source = (src_el.text or "").strip() if src_el is not None else ""
-        if source and title.endswith(" - " + source):
-            title = title[: -len(" - " + source)].rstrip()
+        gsrc = (src_el.text or "").strip() if src_el is not None else ""
+        for tail in {gsrc, src["name"], src["site"]} - {""}:
+            if title.endswith(" - " + tail):
+                title = title[: -len(" - " + tail)].rstrip()
         if not (title and link.startswith("http") and pub):
+            continue
+        if src.get("pet_only") and not PET_WORDS.search(title):
             continue
         try:
             ts = int(parsedate_to_datetime(pub).astimezone(timezone.utc).timestamp() * 1000)
         except Exception:
             continue
-        out.append({"title": title, "source": source or "News", "url": link, "ts": ts})
+        x = {"title": title, "source": src["name"], "url": link, "ts": ts}
+        # Google News items: leave img empty so add_images() also resolves the publisher URL
+        img = "" if "news.google.com" in link else item_image(it)
+        if img:
+            x["img"] = img
+        out.append(x)
     return out
+
+def fetch_source(src):
+    """Publisher RSS first; Google News site: search as a fallback."""
+    urls = ([src["own"]] if src.get("own") else []) + [gnews_url(src["site"])]
+    for u in urls:
+        try:
+            got = parse(http_get(u, limit=3_000_000, timeout=30), src)
+        except Exception as e:
+            log("feed failed", src["name"], u[:60], repr(e)[:100])
+            continue
+        fresh = [x for x in got if x["ts"] >= CUTOFF]
+        log("feed", src["name"], "own" if u == src.get("own") else "google", "items", len(got), "fresh", len(fresh))
+        if fresh:
+            return fresh
+    return []
 
 LOG = []
 def log(*a):
@@ -42,23 +106,11 @@ UA = {"User-Agent": "Mozilla/5.0 (MungCat news bot)"}
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 GN_DEBUG = [0]
 GN_FAIL = [0]
-EXCITE_LIST = "https://www.excite.co.jp/news/pet/"
-MAX_PAGES = 15
 
 def http_get(url, limit=500_000, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "ja,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(limit)
-
-def article_links(listing_html):
-    seen, out = set(), []
-    for m in re.finditer(r'(?:https?:)?(?://www\.excite\.co\.jp)?/news/article/([A-Za-z0-9_\-]+)/?', listing_html):
-        slug = m.group(1)
-        if slug in seen:
-            continue
-        seen.add(slug)
-        out.append("https://www.excite.co.jp/news/article/%s/" % slug)
-    return out[:MAX_PAGES]
 
 def meta(html, *names):
     for n in names:
@@ -72,29 +124,6 @@ def meta(html, *names):
 def unescape(s):
     import html as h
     return h.unescape(s)
-
-def parse_article(url, html):
-    title = unescape(meta(html, "og:title", "twitter:title"))
-    title = re.sub(r"\s*[|｜]\s*(?:Excite|エキサイト).*$", "", title).strip()
-    img = unescape(meta(html, "og:image", "twitter:image"))
-    if img.startswith("//"):
-        img = "https:" + img
-    if not img.startswith("https://"):
-        img = ""
-    pub = meta(html, "article:published_time", "pubdate", "date")
-    ts = None
-    if pub:
-        try:
-            ts = int(datetime.fromisoformat(pub.replace("Z", "+00:00")).timestamp() * 1000)
-        except Exception:
-            ts = None
-    if ts is None:
-        ts = int(datetime.now(timezone.utc).timestamp() * 1000)
-    source = unescape(meta(html, "og:site_name")) or "Excite ニュース"
-    if not title:
-        return None
-    return {"title": title, "source": source, "url": url, "ts": ts, "img": img}
-
 
 import base64, time
 
@@ -188,48 +217,29 @@ def add_images(items, limit=24, budget=240):
             ok += 1
     log("images found", ok, "of", min(limit, len(items)))
 
-def excite_items():
-    out = []
-    try:
-        html = http_get(EXCITE_LIST).decode("utf-8", "replace")
-        links = article_links(html)
-        log("excite list bytes", len(html), "article links", len(links))
-    except Exception as e:
-        log("excite list failed", repr(e))
-        return out
-    for u in links:
-        try:
-            it = parse_article(u, http_get(u).decode("utf-8", "replace"))
-            if it:
-                out.append(it)
-        except Exception as e:
-            log("skip", u, repr(e))
-    return out
+CUTOFF = int((datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86400) * 1000)
+
+def norm(t):
+    return re.sub(r"[\s「」『』【】（）()！!？?…・、。,.\-－—~〜]", "", t)
 
 def main():
-    items, seen = [], set()
-    for x in excite_items():
-        seen.add(x["title"])
-        items.append(x)
-    for q in QUERIES:
-        try:
-            req = urllib.request.Request(feed_url(q), headers={"User-Agent": "Mozilla/5.0 (MungCat news bot)"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                got = parse(r.read())
-        except Exception as e:
-            log("skip google", q, repr(e))
+    allx = []
+    for src in SOURCES:
+        allx += fetch_source(src)
+    # newest first, so the newest copy wins when two headlines are the same
+    allx.sort(key=lambda x: -x["ts"])
+    items, seen, per = [], set(), {}
+    for x in allx:
+        key = norm(x["title"])
+        if key in seen or per.get(x["source"], 0) >= PER_SOURCE:
             continue
-        for x in got:
-            key = x["title"]
-            if key in seen:
-                continue
-            seen.add(key)
-            items.append(x)
-    items.sort(key=lambda x: -x["ts"])
+        seen.add(key)
+        per[x["source"]] = per.get(x["source"], 0) + 1
+        items.append(x)
     items = items[:MAX_ITEMS]
     add_images(items)
     if not items:
-        print("no items fetched; keeping previous news.json", file=sys.stderr)
+        log("no items fetched; keeping previous news.json")
         return
     data = {"updated": int(datetime.now(timezone.utc).timestamp() * 1000), "items": items}
     with open("news.json", "w", encoding="utf-8") as f:
