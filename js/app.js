@@ -290,23 +290,25 @@ const P1="images/p1.jpg",P2="images/p2.jpg",P3="images/p3.jpg",P4="images/p4.jpg
 
 const DON={t:12300,g:50000,n:84};
 const evx=(ja,o)=>{const e=EV.find(x=>Array.isArray(x.t)&&x.t[0]===ja);if(e)Object.assign(e,o);else console.warn('no event',ja)};
-evx("愛犬の手作りおやつ教室",{});
-evx("🎂 愛犬・愛猫のお誕生日会 貸切プラン",{gal:[IV1,IE1],dt:[["📅 ご予約制", "📅 예약제", "📅 By reservation"], ["⏱ 約2時間・貸切", "⏱ 약 2시간·대관", "⏱ About 2 hours, private"], ["🐾 犬・猫どちらもOK", "🐾 강아지·고양이 모두 OK", "🐾 Dogs and cats welcome"]]});
-evx("ノーズワーク体験",{gal:[P5,IV2],dt:[["⏱ 所要時間：約60分", "⏱ 소요 시간: 약 60분", "⏱ Duration: about 60 min"], ["🔰 初めての子も歓迎", "🔰 처음인 아이도 환영", "🔰 First-timers welcome"], ["🎒 持ち物：好きなおやつ", "🎒 준비물: 좋아하는 간식", "🎒 Bring: favorite treats"]]});
-evx("しつけ教室",{gal:[P4,IV3],dt:[["⏱ 所要時間：約60分", "⏱ 소요 시간: 약 60분", "⏱ Duration: about 60 min"], ["👥 少人数制・先着順", "👥 소규모·선착순", "👥 Small group, first come"], ["🎒 持ち物：リード・ごほうび", "🎒 준비물: 리드줄·간식", "🎒 Bring: leash, treats"]]});
-evx("ドッグトレッキング",{gal:[IV4],dt:[["⏱ 所要時間：2〜3時間", "⏱ 소요 시간: 2~3시간", "⏱ Duration: 2–3 hours"], ["🥾 持ち物：水・歩きやすい靴・ハーネス", "🥾 준비물: 물·편한 신발·하네스", "🥾 Bring: water, sturdy shoes, harness"], ["🐕 愛犬の体力に合わせたコース", "🐕 반려견 체력에 맞춘 코스", "🐕 Route matched to your dog's stamina"]]});
-evx("ディスクドッグ体験",{gal:[IV6],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🥏 初心者向け・ディスクはお貸しします", "🥏 초보자용·디스크는 빌려드려요", "🥏 Beginner-friendly, discs provided"], ["🎒 持ち物：水・リード", "🎒 준비물: 물·리드줄", "🎒 Bring: water, leash"]]});
-evx("ペットの応急処置セミナー",{img:P2,pos:'55% 50%',gal:[P2],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🩹 内容：止血・包帯・熱中症の基本（予定）", "🩹 내용: 지혈·붕대·열사병 기본 (예정)", "🩹 Topics: bleeding, bandaging, heatstroke basics (planned)"], ["🐕 愛犬同伴OK（予定）", "🐕 반려견 동반 가능 (예정)", "🐕 Dogs may join (planned)"]]});
-evx("ペットの防災ワークショップ",{img:P3,pos:'72% 45%',gal:[P3],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🎒 内容：避難グッズの確認・キャリーに慣れる練習", "🎒 내용: 대피 용품 점검·이동장 적응 연습", "🎒 Topics: checking go-bags, carrier practice"], ["🏠 同行避難のポイントを学ぶ", "🏠 동행 피난 포인트를 배워요", "🏠 Learn key points of evacuating together"]]});
-evx("ペットと泊まれるホテル紹介",{t:["ペットホテル見学会","펫호텔 견학회","Pet hotel tour"],m:["お預かりスペースやケージ、過ごし方を見学できます（企画中）","맡기는 공간과 케이지, 지내는 모습을 견학해요 (기획 중)","See the boarding space and how pets spend their stay (planned)"],img:P1,pos:'35% 55%',gal:[P1],dt:[["⏱ 所要時間：約45分", "⏱ 소요 시간: 약 45분", "⏱ Duration: about 45 min"], ["🛏️ お預かりスペース・ケージを見学", "🛏️ 맡기는 공간·케이지 견학", "🛏️ See the boarding area and kennels"], ["👀 スタッフに質問できます", "👀 스태프에게 질문할 수 있어요", "👀 Ask staff your questions"]]});
-evx("ドッグラン貸切体験",{t:["室内ドッグラン貸切体験","실내 도그런 단독 대여 체험","Private indoor dog run"],m:["広い室内でのびのび遊べます。スタッフが見守ります（企画中）","넓은 실내에서 마음껏 뛰어놀아요. 스태프가 지켜봐 줘요 (기획 중)","Play freely indoors with staff watching over (planned)"],img:P6,pos:'55% 60%',gal:[P6],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🏃 広い室内で思いきり遊べます", "🏃 넓은 실내에서 마음껏 뛰어놀아요", "🏃 Plenty of room to run indoors"], ["🎾 持ち物：お気に入りのおもちゃ", "🎾 준비물: 좋아하는 장난감", "🎾 Bring: a favorite toy"]]});
+evx("愛犬の手作りおやつ教室",{gal:[IA,"images/ev/oyatsu-1.jpg","images/ev/oyatsu-g-2.jpg","images/ev/oyatsu-g-4.jpg"]});
+evx("🎂 愛犬・愛猫のお誕生日会 貸切プラン",{gal:[IV1,"images/ev/bday-2.jpg","images/ev/bday-3.jpg","images/ev/bday-4.jpg"],dt:[["📅 ご予約制", "📅 예약제", "📅 By reservation"], ["⏱ 約2時間・貸切", "⏱ 약 2시간·대관", "⏱ About 2 hours, private"], ["🐾 犬・猫どちらもOK", "🐾 강아지·고양이 모두 OK", "🐾 Dogs and cats welcome"]]});
+evx("ノーズワーク体験",{gal:[P5,IV2,"images/ev/nose-2.jpg","images/ev/nose-4.jpg"],dt:[["⏱ 所要時間：約60分", "⏱ 소요 시간: 약 60분", "⏱ Duration: about 60 min"], ["🔰 初めての子も歓迎", "🔰 처음인 아이도 환영", "🔰 First-timers welcome"], ["🎒 持ち物：好きなおやつ", "🎒 준비물: 좋아하는 간식", "🎒 Bring: favorite treats"]]});
+evx("しつけ教室",{gal:[P4,IV3,"images/ev/train-3.jpg","images/ev/train-4.jpg"],dt:[["⏱ 所要時間：約60分", "⏱ 소요 시간: 약 60분", "⏱ Duration: about 60 min"], ["👥 少人数制・先着順", "👥 소규모·선착순", "👥 Small group, first come"], ["🎒 持ち物：リード・ごほうび", "🎒 준비물: 리드줄·간식", "🎒 Bring: leash, treats"]]});
+evx("ドッグトレッキング",{gal:[IV4,"images/ev/trek-1.jpg","images/ev/trek-2.jpg","images/ev/trek-3.jpg"],dt:[["⏱ 所要時間：2〜3時間", "⏱ 소요 시간: 2~3시간", "⏱ Duration: 2–3 hours"], ["🥾 持ち物：水・歩きやすい靴・ハーネス", "🥾 준비물: 물·편한 신발·하네스", "🥾 Bring: water, sturdy shoes, harness"], ["🐕 愛犬の体力に合わせたコース", "🐕 반려견 체력에 맞춘 코스", "🐕 Route matched to your dog's stamina"]]});
+evx("ディスクドッグ体験",{gal:[IV6,"images/ev/disc-1.jpg","images/ev/disc-3.jpg","images/ev/disc-4.jpg"],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🥏 初心者向け・ディスクはお貸しします", "🥏 초보자용·디스크는 빌려드려요", "🥏 Beginner-friendly, discs provided"], ["🎒 持ち物：水・リード", "🎒 준비물: 물·리드줄", "🎒 Bring: water, leash"]]});
+evx("ペットの応急処置セミナー",{img:P2,pos:'55% 50%',gal:[P2,"images/ev/aid-1.jpg","images/ev/aid-3.jpg","images/ev/aid-6.jpg"],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🩹 内容：止血・包帯・熱中症の基本（予定）", "🩹 내용: 지혈·붕대·열사병 기본 (예정)", "🩹 Topics: bleeding, bandaging, heatstroke basics (planned)"], ["🐕 愛犬同伴OK（予定）", "🐕 반려견 동반 가능 (예정)", "🐕 Dogs may join (planned)"]]});
+evx("ペットの防災ワークショップ",{img:P3,pos:'72% 45%',gal:[P3,"images/ev/bosai-1.jpg","images/ev/bosai-2.jpg","images/ev/bosai-6.jpg"],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🎒 内容：避難グッズの確認・キャリーに慣れる練習", "🎒 내용: 대피 용품 점검·이동장 적응 연습", "🎒 Topics: checking go-bags, carrier practice"], ["🏠 同行避難のポイントを学ぶ", "🏠 동행 피난 포인트를 배워요", "🏠 Learn key points of evacuating together"]]});
+evx("ペットと泊まれるホテル紹介",{t:["ペットホテル見学会","펫호텔 견학회","Pet hotel tour"],m:["お預かりスペースやケージ、過ごし方を見学できます（企画中）","맡기는 공간과 케이지, 지내는 모습을 견학해요 (기획 중)","See the boarding space and how pets spend their stay (planned)"],img:P1,pos:'35% 55%',gal:[P1,"images/ev/hotel-1.jpg","images/ev/hotel-4.jpg","images/ev/hotel-6.jpg"],dt:[["⏱ 所要時間：約45分", "⏱ 소요 시간: 약 45분", "⏱ Duration: about 45 min"], ["🛏️ お預かりスペース・ケージを見学", "🛏️ 맡기는 공간·케이지 견학", "🛏️ See the boarding area and kennels"], ["👀 スタッフに質問できます", "👀 스태프에게 질문할 수 있어요", "👀 Ask staff your questions"]]});
+evx("ドッグラン貸切体験",{t:["室内ドッグラン貸切体験","실내 도그런 단독 대여 체험","Private indoor dog run"],m:["広い室内でのびのび遊べます。スタッフが見守ります（企画中）","넓은 실내에서 마음껏 뛰어놀아요. 스태프가 지켜봐 줘요 (기획 중)","Play freely indoors with staff watching over (planned)"],img:P6,pos:'55% 60%',gal:[P6,"images/ev/run-2.jpg","images/ev/run-3.jpg","images/ev/run-4.jpg"],dt:[["⏱ 所要時間：約90分", "⏱ 소요 시간: 약 90분", "⏱ Duration: about 90 min"], ["🏃 広い室内で思いきり遊べます", "🏃 넓은 실내에서 마음껏 뛰어놀아요", "🏃 Plenty of room to run indoors"], ["🎾 持ち物：お気に入りのおもちゃ", "🎾 준비물: 좋아하는 장난감", "🎾 Bring: a favorite toy"]]});
+// 履歴に残す体験の目印（並び順が変わっても同じ体験を指す）
+function evKey(e){if(!e._k)e._k=Array.isArray(e.t)?'s:'+e.t[0]:'u:'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);return e._k}
 function evGal(e){return e.gal&&e.gal.length?e.gal:(e.img?[e.img]:[])}
 function openEv(i){const e=EV[i],g=evGal(e);LB.list=g;EG.list=g;EG.m=0;const cl={exp:'eExp',sem:'eSem',hotel:'eHotel'},ap=applied[i];
- $('#dbody').innerHTML=`${g.length?`<div class="evg">${evgIn()}</div><p class="sm galh">📷 ${t('galHint')}</p>`:''}<div class="dl"><span class="tag">${t(cl[e.c])}</span>${e.u?`<span class="tag">${t('pend')}</span>`:(e.real?'':`<span class="tag">${t('smp')}</span>`)}<h2 style="margin-top:6px">${tx(e.t)}</h2><p class="evd">${e.d?tx(e.d):t('tbd')}</p>${e.host?`<p>${t('host')}: ${esc(e.host)}</p>`:''}<p>${tx(e.m)}</p>${e.x?`<p class="sm">${tx(e.x)}</p>`:''}
+ $('#dbody').innerHTML=`${g.length?`<div class="evg">${evgIn()}</div>${g.length>1?`<p class="sm galh">📷 ${t('galHint')}${g.some(x=>String(x).includes('images/ev/'))?`<br>※ ${t('galAIn')}`:''}</p>`:''}`:''}<div class="dl"><span class="tag">${t(cl[e.c])}</span>${e.u?`<span class="tag">${t('pend')}</span>`:(e.real?'':`<span class="tag">${t('smp')}</span>`)}<h2 style="margin-top:6px">${tx(e.t)}</h2><p class="evd">${e.d?tx(e.d):t('tbd')}</p>${e.host?`<p>${t('host')}: ${esc(e.host)}</p>`:''}<p>${tx(e.m)}</p>${e.x?`<p class="sm">${tx(e.x)}</p>`:''}
  ${e.dt?`<h3 class="h3">${t('evInfo')}</h3><ul class="ul">${e.dt.map(d=>`<li>${tx(d)}</li>`).join('')}</ul><p class="sm">${t('evdN')}</p>`:''}
  <h3 class="h3">${t('apT')}</h3>`+(ap?`<div class="apok">${t('apOk')}</div><div class="act"><button class="btn o" data-mc="evun" data-n="${i}">${t('apCancel')}</button></div>`:
  `<form class="apf" data-n="${i}"><label>${t('apName')}<input name="n" required></label><label>${t('apCt')}<input name="c" required></label><label>${t('apN')}<select name="p"><option>1</option><option>2</option><option>3</option></select></label><label>${t('apMsg')}<textarea name="m" rows="2"></textarea></label><div class="act"><button class="btn">${t('apSend')}</button></div></form>`)+`</div>`;
- if(!dlg.open)dlg.showModal()}
+ LB.ev=i;dlg.__ev=i;if(!dlg.open)dlg.showModal();else if(history.state&&history.state.m==='d')history.replaceState({...history.state,ek:evKey(e)},'');dlg.__ev=null}
 document.addEventListener('submit',e=>{const f=e.target;if(!f.classList.contains('apf'))return;e.preventDefault();applied[+f.dataset.n]=true;rEv();openEv(+f.dataset.n)});
 function rDon(){const el=$('#don');if(!el)return;const pc=Math.min(100,Math.round(DON.t/DON.g*100));
  el.innerHTML=`<h2>💛 ${t('dnT')}</h2><p>${t('dnB')}</p><div class="pbar"><i style="width:${pc}%"></i></div><p class="sm">${t('dnP').replace('{a}',DON.t.toLocaleString()).replace('{g}',DON.g.toLocaleString())}｜${t('dnC').replace('{n}',DON.n)}</p><div class="dbt">${[50,100,300].map(v=>`<button class="btn o" data-mc="don" data-n="${v}">💛 ${v}pt</button>`).join('')}</div><p class="sm">${t('dnN')}</p>`}
@@ -329,45 +331,84 @@ Object.assign(T.ja,{"galHint": "写真をタップで拡大（全{n}枚・左右
 Object.assign(T.ko,{"galHint": "사진을 터치하면 크게 볼 수 있어요 (총 {n}장·좌우로 넘기기)", "evDet": "상세보기", "evPhoto": "사진 (4장 이상·필수)", "evPh4": "사진을 4장 이상 선택해 주세요", "lbX": "닫기"});
 Object.assign(T.en,{"galHint": "Tap a photo to enlarge ({n} photos, swipe)", "evDet": "View details", "evPhoto": "Photos (4 or more, required)", "evPh4": "Please choose at least 4 photos", "lbX": "Close"});
 
-// ---- 写真ビューア ----
+// ---- 写真ビューア（全画面・左右スライド・最後→最初にループ） ----
 const LB={list:[],i:0};
-(function(){const d=document.createElement('dialog');d.id='lb';d.innerHTML='<button class="lbx" aria-label="close">✕</button><button class="lbp" aria-label="prev">‹</button><img alt=""><button class="lbn" aria-label="next">›</button><div class="lbc"></div>';document.body.appendChild(d);
- const im=d.querySelector('img'),c=d.querySelector('.lbc');
- const show=k=>{const n=LB.list.length;if(!n)return;LB.i=(k+n)%n;im.src=LB.list[LB.i];c.textContent=(LB.i+1)+' / '+n;d.querySelector('.lbp').hidden=d.querySelector('.lbn').hidden=n<2};
- window.openLB=k=>{show(k);if(!d.open)d.showModal()};
- d.querySelector('.lbx').onclick=()=>d.close();d.querySelector('.lbp').onclick=()=>show(LB.i-1);d.querySelector('.lbn').onclick=()=>show(LB.i+1);
- d.addEventListener('click',e=>{if(e.target===d)d.close()});
- let x0=null;d.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});d.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)show(LB.i+(dx<0?1:-1))});
- d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(LB.i-1);if(e.key==='ArrowRight')show(LB.i+1)});
+(function(){const d=document.createElement('dialog');d.id='lb';
+ d.innerHTML='<button class="lbx" aria-label="close">✕</button><button class="lbp" aria-label="prev">‹</button><div class="lbv"><div class="lbt"></div></div><button class="lbn" aria-label="next">›</button><div class="lbc" role="status" aria-live="polite"></div>';
+ document.body.appendChild(d);
+ const tr=d.querySelector('.lbt'),v=d.querySelector('.lbv'),c=d.querySelector('.lbc');
+ let pos=0,busy=0,tm=0;
+ const n=()=>LB.list.length,off=()=>n()>1?1:0;
+ // 前後に複製を置いて、最後→最初・最初→最後もなめらかにつなぐ
+ const build=()=>{const L=LB.list,a=L.length>1?[L[L.length-1],...L,L[0]]:L;tr.innerHTML=a.map(s=>`<div class="lbs"><img src="${s}" alt="" draggable="false"></div>`).join('')};
+ const place=(anim,dx)=>{tr.style.transition=anim?'transform .32s ease':'none';tr.style.transform=`translateX(calc(${-pos*100}% + ${dx||0}px))`};
+ const label=()=>{const k=n();LB.i=((pos-off())%k+k)%k;if(d.open&&history.state&&history.state.m==='lb'&&history.state.p!==LB.i)history.replaceState({...history.state,p:LB.i},'');c.textContent=(LB.i+1)+' / '+k+(String(LB.list[LB.i]).includes('images/ev/')?'｜'+t('galAI'):'')};
+ const settle=()=>{busy=0;if(pos<1)pos=n();else if(pos>n())pos=1;place(false)};
+ const go=s=>{if(n()<2||busy)return;busy=1;pos+=s;place(true);label();clearTimeout(tm);tm=setTimeout(settle,340)};
+ window.openLB=k=>{clearTimeout(tm);busy=0;x0=null;pid=null;build();pos=(k||0)+off();place(false);label();d.querySelector('.lbp').hidden=d.querySelector('.lbn').hidden=n()<2;if(!d.open)d.showModal()};
+ d.querySelector('.lbx').onclick=()=>d.close();d.querySelector('.lbp').onclick=()=>go(-1);d.querySelector('.lbn').onclick=()=>go(1);
+ d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+ // 指・マウスで引っぱると一緒に動く
+ let x0=null,y0=0,dx=0,mv=0,pid=null;
+ v.addEventListener('pointerdown',e=>{if(e.button!==0||busy||x0!=null)return;x0=e.clientX;y0=e.clientY;dx=0;mv=0;pid=e.pointerId;v.setPointerCapture(pid)});
+ v.addEventListener('pointermove',e=>{if(x0==null||e.pointerId!==pid)return;mv=Math.max(mv,Math.abs(e.clientX-x0),Math.abs(e.clientY-y0));if(n()<2)return;dx=e.clientX-x0;place(false,dx)});
+ const end=e=>{if(x0==null||e.pointerId!==pid)return;const x0s=x0;x0=null;pid=null;if(Math.abs(dx)>50){go(dx<0?1:-1);return}
+  // 写真の外（黒い余白）をタップしたら閉じる
+  mv=Math.max(mv,Math.abs(e.clientX-x0s),Math.abs(e.clientY-y0));if(mv<6){const im=tr.children[pos]&&tr.children[pos].querySelector('img'),r=im&&im.getBoundingClientRect();if(r&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)){place(false);d.close();return}}
+  place(true)};
+ v.addEventListener('pointerup',end);v.addEventListener('pointercancel',e=>{if(x0==null||e.pointerId!==pid)return;x0=null;pid=null;place(true)});
  document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('.gal img');if(g)openLB(+g.dataset.gi||0)})})();
-// サンプルイベントは写真を4枚以上に（サンプル写真を流用）
-{const pool=[P1,P2,P3,P4,P5,P6,IV1,IV2,IV3,IV4,IV6,IE1].filter(Boolean);
- EV.forEach((e,n)=>{if(e.u)return;const g=[...new Set(evGal(e))];for(let k=0;g.length<4&&k<pool.length*2;k++){const p=pool[(n*3+k)%pool.length];if(!g.includes(p))g.push(p)}e.gal=g})}
-Object.assign(T.ja,{"galHint": "小さい写真をタップで大きく表示・大きい写真は左右にスワイプ"});
-Object.assign(T.ko,{"galHint": "작은 사진을 누르면 크게, 큰 사진은 좌우로 넘길 수 있어요"});
-Object.assign(T.en,{"galHint": "Tap a small photo to enlarge; swipe the big photo"});
+Object.assign(T.ja,{"galAIn": "「AI」マークの写真はAIで作ったイメージ画像で、実際の様子とは異なります。"});
+Object.assign(T.ko,{"galAIn": "「AI」 표시가 있는 사진은 AI로 만든 이미지 예시이며, 실제 모습과 다를 수 있어요."});
+Object.assign(T.en,{"galAIn": "Photos marked AI are AI-generated illustrations, not the actual event."});
+Object.assign(T.ja,{"galAI": "イメージ画像（AI生成・実際の様子とは異なります）"});
+Object.assign(T.ko,{"galAI": "이미지 예시 (AI 생성·실제 모습과 다를 수 있어요)"});
+Object.assign(T.en,{"galAI": "Illustrative image (AI-generated, not the actual event)"});
+Object.assign(T.ja,{"galHint": "写真をタップすると大きく表示され、左右にスワイプして見られます"});
+Object.assign(T.ko,{"galHint": "사진을 누르면 크게 보이고, 좌우로 넘겨 볼 수 있어요"});
+Object.assign(T.en,{"galHint": "Tap a photo to view it full screen, then swipe left or right"});
 
-// ---- イベント写真：大1枚＋小3枚 ----
+// ---- イベント写真：大1枚＋小3枚（タップで全画面ビューア） ----
 const EG={list:[],m:0};
+const evAria=(src,k,n)=>t('galOpen')+' '+(k+1)+' / '+n+(String(src).includes('images/ev/')?'（'+t('galAI')+'）':'');
+Object.assign(T.ja,{"galOpen": "写真を大きく表示"});Object.assign(T.ko,{"galOpen": "사진 크게 보기"});Object.assign(T.en,{"galOpen": "Open photo"});
 function evgIn(){const g=EG.list,m=EG.m;
- return `<div class="evm"><img src="${g[m]}" alt=""><span class="evn">${m+1} / ${g.length}</span></div>`+(g.length>1?`<div class="evt">${g.map((x,k)=>k===m?'':`<img src="${x}" alt="" data-ek="${k}">`).join('')}</div>`:'')}
+ return `<div class="evm"><img src="${g[m]}" alt="" aria-label="${evAria(g[m],m,g.length)}" data-ek="${m}" tabindex="0" role="button"><span class="evn">${m+1} / ${g.length}</span>${String(g[m]).includes('images/ev/')?`<span class="evai">${t('galAI')}</span>`:''}</div>`+(g.length>1?`<div class="evt">${g.map((x,k)=>k===m?'':`<span class="evtw"><img src="${x}" alt="" aria-label="${evAria(x,k,g.length)}" data-ek="${k}" tabindex="0" role="button">${String(x).includes('images/ev/')?'<i class="evtai">AI</i>':''}</span>`).join('')}</div>`:'')}
 function evgGo(k){const n=EG.list.length;if(!n)return;EG.m=(k+n)%n;const b=document.querySelector('#dbody .evg');if(b)b.innerHTML=evgIn()}
-document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('.evt img');if(x)evgGo(+x.dataset.ek)});
+document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('.evg img');if(x){LB.list=EG.list;openLB(+x.dataset.ek)}});
+document.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const x=e.target.closest&&e.target.closest('.evg img');if(x){e.preventDefault();LB.list=EG.list;openLB(+x.dataset.ek)}});
+// ビューアを閉じたら、最後に見た写真を大きい写真に
+document.getElementById('lb').addEventListener('close',()=>{if(LB.list===EG.list&&document.querySelector('#dbody .evg')){evgGo(LB.i);const m=document.querySelector('#dbody .evm img');if(m)m.focus({preventScroll:true})}});
 {let x0=null;document.addEventListener('touchstart',e=>{x0=e.target.closest&&e.target.closest('.evm')?e.touches[0].clientX:null},{passive:true});
  document.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)evgGo(EG.m+(dx<0?1:-1))})}
 
 // ---- 戻るボタン・外側タップで閉じる ----
-{let dh=false,lh=false,cur='home',pop=false;
+{let dh=false,lh=false,cur='home',pop=false,skip=0,pend=0;
  const lb=document.getElementById('lb');
- const patch=(d,get,set)=>{const sm=d.showModal.bind(d);d.showModal=function(){if(!d.open&&!get()){history.pushState({m:1},'');set(true)}sm()};
-  d.addEventListener('close',()=>{if(d.open)return;if(get()){set(false);if(history.state&&history.state.m)history.back()}})};
- patch(dlg,()=>dh,v=>dh=v);if(lb)patch(lb,()=>lh,v=>lh=v);
+ const patch=(d,get,set,k)=>{const sm=d.showModal.bind(d);d.showModal=function(){if(!d.open&&!get()){{const ei=k==='lb'?(dlg.open&&LB.ev!=null?LB.ev:null):(d.__ev==null?null:d.__ev);history.pushState({m:k,tab:cur,ek:ei!=null&&EV[ei]?evKey(EV[ei]):null,p:k==='lb'?LB.i:null},'')}set(true)}d.__ev=null;sm()};
+  d.addEventListener('close',()=>{if(d.open)return;if(get()){set(false);if(skip)pend++;else if(history.state&&history.state.m){skip++;history.back()}}})};
+ patch(dlg,()=>dh,v=>dh=v,'d');if(lb)patch(lb,()=>lh,v=>lh=v,'lb');
  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
  history.replaceState({tab:'home'},'');
  document.addEventListener('click',e=>{const tb=e.target.closest&&e.target.closest('[data-tab]');if(!tb||pop)return;const id=tb.dataset.tab;if(id!==cur){cur=id;history.pushState({tab:id},'')}});
- window.addEventListener('popstate',e=>{
-  if(lb&&lb.open){lh=false;lb.close();return}
-  if(dlg.open){dh=false;dlg.close();return}
+ window.addEventListener('popstate',e=>{if(skip){skip--;
+   // 閉じる操作が続いたときは、前の「戻る」が終わってから次を処理する
+   if(pend){pend--;if(history.state&&history.state.m){skip++;history.back()}}return}
+  // 到着した履歴に合わせて、写真ビューア・詳細・タブをまとめてそろえる
+  const st=e.state||{},si=st.ek!=null?EV.findIndex(x=>evKey(x)===st.ek):-1;
+  const goTab=id=>{if(id&&id!==cur){cur=id;pop=true;const b=document.querySelector('[data-tab="'+id+'"]');if(b)b.click();pop=false}};
+  if(st.m&&st.tab)goTab(st.tab);
+  if(st.m==='lb'&&lb){const p=st.p||0;
+   if(si>=0){if(!dlg.open){dh=true;openEv(si)}if(!lb.open){lh=true;openLB(p)}return}
+   if(lb.open)return;
+   if(st.ek==null&&LB.list.length){lh=true;openLB(p);return}
+   history.replaceState({tab:st.tab||cur},'');return}
+  if(lb&&lb.open){lh=false;lb.close()}
+  if(st.m==='d'&&si>=0){if(!dlg.open){dh=true;openEv(si)}return}
+  if(st.m==='d'&&dlg.open)return
+  // 復元できない画面の履歴は、ふつうのタブ履歴に置き換えて空振りを防ぐ
+  if(st.m){history.replaceState({tab:st.tab||cur},'');return}
+  if(dlg.open){dh=false;dlg.close()}
   const id=(e.state&&e.state.tab)||'home';if(id!==cur){cur=id;pop=true;const b=document.querySelector('[data-tab="'+id+'"]');if(b)b.click();pop=false}})}
 Object.assign(T.ja,{"bzT": "ペットのニュース・SNS話題", "bzS": "ニュースやSNSで話題の投稿を、ここでまとめて。注目のアカウントも紹介します。", "bzN": "ニュース", "bzP": "SNS", "bzA": "注目アカウント", "bzReg": "👤 マイアカウント登録", "bzNote": "※プロトタイプ用の参考イメージです（記事・投稿・アカウントはすべてサンプル）。今後、公式API・RSS・埋め込みなどで自動収集する予定です。", "bzOpen": "元の記事・投稿を開く", "bzOpenN": "自動収集の開始後に、元のページへリンクします。", "bzFol": "プロフィールを開く", "bzFw": "フォロワー", "bzPr": "PR掲載中", "bzPend": "審査中", "bzFT": "マイアカウント登録", "bzFI": "ペット関連のアカウントなら、個人のインフルエンサー・ショップ・団体どなたでも登録できます。審査後に掲載されます。", "bzPl": "プラットフォーム", "bzHd": "アカウント名（@なし）", "bzUr": "プロフィールURL", "bzFl": "フォロワー数（目安）", "bzKd": "主なペット", "bzIn": "紹介文", "bzAg1": "投稿内容に責任を持つことに同意します", "bzAg2": "動物の虐待・不適切な飼育・無許可の販売を扱わないことに同意します", "bzSend": "登録を申し込む", "bzDone": "申込を受け付けました。審査後に掲載されます（プロトタイプ用の参考イメージのため、すぐ表示されます）。", "bzPromoN": "", "bzK_dog": "犬", "bzK_cat": "猫", "bzK_fer": "フェレット", "bzK_rep": "爬虫類", "bzK_bird": "鳥", "bzK_oth": "その他"});
 Object.assign(T.ko,{"bzT": "반려동물 뉴스 · SNS 화제", "bzS": "뉴스와 SNS에서 화제인 글을 한곳에서. 주목할 계정도 소개해요.", "bzN": "뉴스", "bzP": "SNS", "bzA": "주목 계정", "bzReg": "👤 내 계정 등록", "bzNote": "※프로토타입용 참고 이미지입니다 (기사·게시물·계정은 모두 샘플). 앞으로 공식 API·RSS·임베드 등으로 자동 수집할 예정이에요.", "bzOpen": "원문 열기", "bzOpenN": "자동 수집이 시작되면 원문 페이지로 연결돼요.", "bzFol": "프로필 열기", "bzFw": "팔로워", "bzPr": "홍보 중", "bzPend": "심사 중", "bzFT": "내 계정 등록", "bzFI": "반려동물 관련 계정이라면 개인 인플루언서·샵·단체 누구나 등록할 수 있어요. 심사 후 게재돼요.", "bzPl": "플랫폼", "bzHd": "계정 이름 (@ 제외)", "bzUr": "프로필 URL", "bzFl": "팔로워 수 (대략)", "bzKd": "주로 다루는 동물", "bzIn": "소개글", "bzAg1": "게시하는 내용에 책임을 지는 데 동의해요", "bzAg2": "동물 학대·부적절한 사육·무허가 판매를 다루지 않는 데 동의해요", "bzSend": "등록 신청하기", "bzDone": "신청이 접수됐어요. 심사 후 게재돼요 (프로토타입용 참고 이미지라 바로 표시돼요).", "bzPromoN": "", "bzK_dog": "강아지", "bzK_cat": "고양이", "bzK_fer": "페럿", "bzK_rep": "파충류", "bzK_bird": "새", "bzK_oth": "기타"});
