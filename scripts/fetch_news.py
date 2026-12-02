@@ -39,6 +39,8 @@ def log(*a):
     LOG.append(m)
 
 UA = {"User-Agent": "Mozilla/5.0 (MungCat news bot)"}
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+GN_DEBUG = [0]
 EXCITE_LIST = "https://www.excite.co.jp/news/pet/"
 MAX_PAGES = 15
 
@@ -114,11 +116,26 @@ def resolve_google(url):
     except Exception:
         pass
     try:
-        html = http_get("https://news.google.com/rss/articles/" + gid + "?hl=ja&gl=JP&ceid=JP:ja", limit=300_000, timeout=10).decode("utf-8", "replace")
-        sg = re.search(r'data-n-a-sg="([^"]+)"', html)
-        ts = re.search(r'data-n-a-ts="([^"]+)"', html)
+        sg = ts = None
+        for pu in ("https://news.google.com/articles/" + gid + "?hl=ja&gl=JP&ceid=JP:ja",
+                   "https://news.google.com/rss/articles/" + gid + "?hl=ja&gl=JP&ceid=JP:ja"):
+            req = urllib.request.Request(pu, headers={"User-Agent": BROWSER_UA, "Accept-Language": "ja,en;q=0.8",
+                                                      "Cookie": "CONSENT=YES+cb; SOCS=CAI"})
+            try:
+                with urllib.request.urlopen(req, timeout=10) as r:
+                    html = r.read(400_000).decode("utf-8", "replace")
+                    final = r.geturl()
+            except Exception as e:
+                log("gn page failed", pu[:50], repr(e)[:80])
+                continue
+            sg = re.search(r'data-n-a-sg="([^"]+)"', html)
+            ts = re.search(r'data-n-a-ts="([^"]+)"', html)
+            if sg and ts:
+                break
+            if GN_DEBUG[0] < 2:
+                GN_DEBUG[0] += 1
+                log("gn debug", pu[:45], "len", len(html), "final", final[:70], "has_attr", "data-n-a" in html, "consent", "consent" in html.lower(), "head", re.sub(r"\s+", " ", html[:160]))
         if not (sg and ts):
-            log("gn no sg/ts", gid[:12])
             return ""
         inner = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], gid, int(ts.group(1)), sg.group(1)], separators=(",", ":"))
         body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]], separators=(",", ":"))}).encode()
