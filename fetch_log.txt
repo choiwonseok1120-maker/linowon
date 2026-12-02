@@ -1,12 +1,12 @@
-2026-12-02T16:17:33.659438+00:00
-feed わんちゃんホンポ google items 100 fresh 100
-feed failed ねこちゃんホンポ https://news.google.com/rss/search?q=site%3Anekochan.jp+when <HTTPError 429: 'Too Many Requests'>
-feed failed sippo https://news.google.com/rss/search?q=site%3Asippo.asahi.com+ <HTTPError 429: 'Too Many Requests'>
+2026-12-02T16:20:14.761168+00:00
+feed わんちゃんホンポ google items 90 fresh 90
+feed ねこちゃんホンポ google items 100 fresh 100
+feed sippo google items 9 fresh 5
 feed いぬのきもち・ねこのきもち google items 0 fresh 0
 feed ねこうぇぶ own items 20 fresh 2
 feed Cat Press own items 10 fresh 0
 feed Cat Press google items 0 fresh 0
 feed もふたん own items 0 fresh 0
 feed もふたん google items 0 fresh 0
-images found 14 of 14
-wrote 14 items; 14 with image
+images found 24 of 24
+wrote 31 items; 24 with image
