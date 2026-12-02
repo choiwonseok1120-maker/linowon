@@ -1,13 +1,12 @@
-2026-12-02T11:06:02.825271+00:00
-excite list bytes 100400 article links 15
-gn page failed https://news.google.com/articles/CBMif0FVX3lxTE9XL <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/articles/CBMiX0FVX3lxTE5vS <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/articles/CBMieEFVX3lxTFBfV <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/rss/articles/CBMieEFVX3lxT <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/articles/CBMiakFVX3lxTE1XU <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/articles/CBMiX0FVX3lxTE9Id <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/rss/articles/CBMiX0FVX3lxT <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/articles/CBMiU0FVX3lxTE5QM <HTTPError 429: 'Too Many Requests'>
-gn page failed https://news.google.com/rss/articles/CBMiU0FVX3lxT <HTTPError 429: 'Too Many Requests'>
-images found 2 of 24
-wrote 40 items; 17 with image
+2026-12-02T13:46:47.623485+00:00
+excite list failed <HTTPError 403: 'Forbidden'>
+og fetch failed https://go2senkyo.com/seijika/200828/posts/1598544 <HTTPError 403: 'Forbidden'>
+og fetch failed http://www.excite.co.jp/news/article/wanchan_dog64549/ <HTTPError 403: 'Forbidden'>
+og fetch failed https://go2senkyo.com/seijika/200828/posts/1598295 <HTTPError 403: 'Forbidden'>
+og fetch failed https://news.nicovideo.jp/watch/nw20068444?news_ref=media274 <HTTPError 403: 'Forbidden'>
+og fetch failed https://go2senkyo.com/seijika/200828/posts/1598120 <HTTPError 403: 'Forbidden'>
+og fetch failed https://readyfor.jp/projects/177523 <HTTPError 403: 'Forbidden'>
+og fetch failed https://news.nicovideo.jp/watch/nw20066663?news_ref=tag <HTTPError 403: 'Forbidden'>
+og fetch failed https://news.nicovideo.jp/watch/nw20066374?news_ref=20_20 <HTTPError 403: 'Forbidden'>
+images found 16 of 24
+wrote 40 items; 16 with image
