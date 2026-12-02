@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch pet-related news headlines (title + link only) and write news.json.
 Run by GitHub Actions every 3 hours. Uses only the Python standard library."""
-import json, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
@@ -31,6 +31,12 @@ def parse(xml_bytes):
             continue
         out.append({"title": title, "source": source or "News", "url": link, "ts": ts})
     return out
+
+LOG = []
+def log(*a):
+    m = " ".join(str(x) for x in a)
+    print(m, file=sys.stderr)
+    LOG.append(m)
 
 UA = {"User-Agent": "Mozilla/5.0 (MungCat news bot)"}
 EXCITE_LIST = "https://www.excite.co.jp/news/pet/"
@@ -89,9 +95,11 @@ def parse_article(url, html):
 def excite_items():
     out = []
     try:
-        links = article_links(http_get(EXCITE_LIST).decode("utf-8", "replace"))
+        html = http_get(EXCITE_LIST).decode("utf-8", "replace")
+        links = article_links(html)
+        log("excite list bytes", len(html), "article links", len(links))
     except Exception as e:
-        print("excite list failed", e, file=sys.stderr)
+        log("excite list failed", repr(e))
         return out
     for u in links:
         try:
@@ -99,7 +107,7 @@ def excite_items():
             if it:
                 out.append(it)
         except Exception as e:
-            print("skip", u, e, file=sys.stderr)
+            log("skip", u, repr(e))
     return out
 
 def main():
@@ -113,7 +121,7 @@ def main():
             with urllib.request.urlopen(req, timeout=30) as r:
                 got = parse(r.read())
         except Exception as e:
-            print("skip", q, e, file=sys.stderr)
+            log("skip google", q, repr(e))
             continue
         for x in got:
             key = x["title"]
@@ -129,7 +137,11 @@ def main():
     data = {"updated": int(datetime.now(timezone.utc).timestamp() * 1000), "items": items}
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
-    print("wrote", len(items), "items")
+    log("wrote", len(items), "items;", sum(1 for x in items if x.get("img")), "with image")
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        with open("fetch_log.txt", "w", encoding="utf-8") as f:
+            f.write(datetime.now(timezone.utc).isoformat() + "\n" + "\n".join(LOG) + "\n")
