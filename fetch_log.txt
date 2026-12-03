@@ -1,10 +1,11 @@
-2026-12-03T11:14:51.302458+00:00
+2026-12-03T13:51:55.796839+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 8 fresh 5
 feed いぬのきもち・ねこのきもち google items 0 fresh 0
 feed ねこうぇぶ own items 20 fresh 2
 feed Cat Press own items 10 fresh 0
+feed failed Cat Press https://news.google.com/rss/search?q=site%3Acat-press.com+wh <HTTPError 429: 'Too Many Requests'>
 feed Cat Press google items 0 fresh 0
 feed もふたん own items 0 fresh 0
 feed もふたん google items 0 fresh 0
