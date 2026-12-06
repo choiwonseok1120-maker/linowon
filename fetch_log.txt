@@ -1,7 +1,7 @@
-2026-12-06T06:52:12.997967+00:00
+2026-12-06T09:44:29.165437+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
-feed sippo google items 5 fresh 3
+feed sippo google items 4 fresh 3
 feed いぬのきもち・ねこのきもち google items 0 fresh 0
 feed ねこうぇぶ own items 20 fresh 2
 feed Cat Press own items 10 fresh 0
