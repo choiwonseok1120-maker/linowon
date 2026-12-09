@@ -1,5 +1,6 @@
-2026-12-09T13:15:47.378387+00:00
+2026-12-09T16:32:44.314752+00:00
 feed わんちゃんホンポ google items 100 fresh 100
+feed failed ねこちゃんホンポ https://news.google.com/rss/search?q=site%3Anekochan.jp+when <HTTPError 429: 'Too Many Requests'>
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 1 fresh 1
 feed いぬのきもち・ねこのきもち google items 0 fresh 0
