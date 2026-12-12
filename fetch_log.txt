@@ -1,12 +1,12 @@
-2026-12-12T12:54:56.022518+00:00
-feed わんちゃんホンポ google items 100 fresh 100
-feed ねこちゃんホンポ google items 100 fresh 100
-feed sippo google items 3 fresh 3
-feed いぬのきもち・ねこのきもち google items 0 fresh 0
+2026-12-12T15:52:03.626852+00:00
+feed failed わんちゃんホンポ https://news.google.com/rss/search?q=site%3Awanchan.jp+when% <HTTPError 503: 'Service Unavailable'>
+feed failed ねこちゃんホンポ https://news.google.com/rss/search?q=site%3Anekochan.jp+when <HTTPError 503: 'Service Unavailable'>
+feed failed sippo https://news.google.com/rss/search?q=site%3Asippo.asahi.com+ <HTTPError 503: 'Service Unavailable'>
+feed failed いぬのきもち・ねこのきもち https://news.google.com/rss/search?q=site%3Apet.benesse.ne.j <HTTPError 503: 'Service Unavailable'>
 feed ねこうぇぶ own items 20 fresh 5
 feed Cat Press own items 10 fresh 0
-feed Cat Press google items 0 fresh 0
+feed failed Cat Press https://news.google.com/rss/search?q=site%3Acat-press.com+wh <HTTPError 503: 'Service Unavailable'>
 feed もふたん own items 0 fresh 0
-feed もふたん google items 0 fresh 0
-images found 24 of 24
-wrote 32 items; 24 with image
+feed failed もふたん https://news.google.com/rss/search?q=site%3Amofutan.net+when <HTTPError 503: 'Service Unavailable'>
+images found 5 of 5
+wrote 5 items; 5 with image
