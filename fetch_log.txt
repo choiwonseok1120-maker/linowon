@@ -1,5 +1,4 @@
-2026-12-15T10:32:13.770788+00:00
-feed failed わんちゃんホンポ https://news.google.com/rss/search?q=site%3Awanchan.jp+when% <HTTPError 429: 'Too Many Requests'>
+2026-12-15T13:17:45.566379+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 2 fresh 2
