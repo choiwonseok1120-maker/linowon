@@ -1,4 +1,4 @@
-2026-12-19T18:22:10.722678+00:00
+2026-12-19T21:20:04.598521+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 2 fresh 1
@@ -8,5 +8,29 @@ feed Cat Press own items 10 fresh 0
 feed Cat Press google items 0 fresh 0
 feed もふたん own items 0 fresh 0
 feed もふたん google items 0 fresh 0
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTE81W <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE54Z <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE54V <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE9EU <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTE9OO <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE1od <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTE5Ud <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTFBwe <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTE1nZ <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE9ZT <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiT0FVX3lxTE9mR <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE1LR <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE1CU <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTFBYN <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiT0FVX3lxTE5xd <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTFBEb <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE1yS <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTFBud <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTFA4T <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiVEFVX3lxTE5PW <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiT0FVX3lxTE02e <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTFBYM <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTFBpU <HTTPError 429: 'Too Many Requests'>
+gn page failed https://news.google.com/articles/CBMiUkFVX3lxTE1UQ <HTTPError 429: 'Too Many Requests'>
 images found 24 of 24
 wrote 27 items; 24 with image
