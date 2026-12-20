@@ -1,4 +1,6 @@
-2026-12-20T03:29:09.688872+00:00
+2026-12-20T06:33:13.070937+00:00
+feed failed わんちゃんホンポ https://news.google.com/rss/search?q=site%3Awanchan.jp+when% <HTTPError 429: 'Too Many Requests'>
+feed failed わんちゃんホンポ https://news.google.com/rss/search?q=site%3Awanchan.jp+when% <HTTPError 429: 'Too Many Requests'>
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 2 fresh 1
