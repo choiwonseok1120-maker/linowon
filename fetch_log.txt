@@ -1,4 +1,4 @@
-2026-12-26T00:32:18.407651+00:00
+2026-12-26T03:32:17.414802+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed failed sippo https://news.google.com/rss/search?q=site%3Asippo.asahi.com+ <HTTPError 429: 'Too Many Requests'>
