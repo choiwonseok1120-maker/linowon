@@ -1,12 +1,11 @@
-2026-12-26T03:32:17.414802+00:00
+2026-12-26T06:31:09.140354+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
-feed failed sippo https://news.google.com/rss/search?q=site%3Asippo.asahi.com+ <HTTPError 429: 'Too Many Requests'>
-feed sippo google items 4 fresh 4
+feed sippo google items 5 fresh 5
 feed いぬのきもち・ねこのきもち google items 1 fresh 0
 feed ねこうぇぶ own items 20 fresh 4
 feed Cat Press own items 10 fresh 3
 feed もふたん own items 0 fresh 0
 feed もふたん google items 0 fresh 0
 images found 23 of 24
-wrote 35 items; 26 with image
+wrote 36 items; 26 with image
