@@ -1,7 +1,8 @@
-2027-01-01T01:46:09.892601+00:00
+2027-01-01T10:32:31.758246+00:00
 feed わんちゃんホンポ google items 100 fresh 100
 feed ねこちゃんホンポ google items 100 fresh 100
 feed sippo google items 7 fresh 7
+feed failed いぬのきもち・ねこのきもち https://news.google.com/rss/search?q=site%3Apet.benesse.ne.j <HTTPError 429: 'Too Many Requests'>
 feed いぬのきもち・ねこのきもち google items 1 fresh 0
 feed ねこうぇぶ own items 20 fresh 4
 feed Cat Press own items 10 fresh 5
